@@ -1,0 +1,18 @@
+{
+  "fixture": "spine-order.epub",
+  "result": {
+    "category": "normal",
+    "errorCode": null,
+    "errorType": null,
+    "message": "EPUB narrative text was extracted.",
+    "ok": true,
+    "probe": {
+      "encryptedNarrativeResources": [],
+      "imageCount": 0,
+      "narrativeDocumentCount": 4,
+      "rawVisibleTextChars": 0
+    },
+    "text": "[[Chapter]]Gamma Room\n\n\n\nGAMMA-OPENING words that must appear first in the extracted book because the spine leads with this file.\n\n\n\nGamma answers with a second paragraph before the reading order moves on.\n\n[[Chapter]]Alpha Wing\n\n\n\nALPHA-OPENING words that must appear second in the extracted book, before beta but after gamma.\n\n\n\nAlpha continues with a second paragraph so the block is unmistakable in review.\n\n[[Chapter]]Frontispiece\n\n\n\nFRONTISPIECE-OPENING words sit third in reading order even though the manifest lists this file last.\n\n[[Chapter]]Beta Hall\n\n\n\nBETA-OPENING words that must appear last in the extracted book despite their manifest position.\n\n\n\nBeta ends the book with a closing paragraph."
+  },
+  "forbiddenModules": []
+}

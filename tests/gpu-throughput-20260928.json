@@ -1,0 +1,306 @@
+{
+  "at": "2026-09-28T16:00:46.890Z",
+  "results": [
+    {
+      "name": "warmup",
+      "wallMs": 19423.6,
+      "audioSeconds": 17.150000000000002,
+      "realtimeFactor": 0.8829465186680123,
+      "outputs": [
+        {
+          "loadMs": 5595.0199999999995,
+          "elapsedMs": 19051.34,
+          "samples": [
+            {
+              "chars": 32,
+              "synthesisMs": 8407.580000000002,
+              "audioSeconds": 2.35,
+              "peak": 0.4958280920982361,
+              "rms": 0.06860500217819943
+            },
+            {
+              "chars": 37,
+              "synthesisMs": 1629.539999999999,
+              "audioSeconds": 2.45,
+              "peak": 0.4276159405708313,
+              "rms": 0.06847619382362334
+            },
+            {
+              "chars": 65,
+              "synthesisMs": 1275.5199999999986,
+              "audioSeconds": 3.925,
+              "peak": 0.8084080815315247,
+              "rms": 0.06895322853917514
+            },
+            {
+              "chars": 136,
+              "synthesisMs": 2140.66,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sentences-1",
+      "wallMs": 3108,
+      "audioSeconds": 8.725000000000001,
+      "realtimeFactor": 2.807271557271558,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 3107.7999999999993,
+          "samples": [
+            {
+              "chars": 32,
+              "synthesisMs": 922.7000000000007,
+              "audioSeconds": 2.35,
+              "peak": 0.4958280920982361,
+              "rms": 0.06860500217819943
+            },
+            {
+              "chars": 37,
+              "synthesisMs": 923.2400000000016,
+              "audioSeconds": 2.45,
+              "peak": 0.4276159405708313,
+              "rms": 0.06847619382362334
+            },
+            {
+              "chars": 65,
+              "synthesisMs": 1260.420000000002,
+              "audioSeconds": 3.925,
+              "peak": 0.8084080815315247,
+              "rms": 0.06895322853917514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paragraph-1",
+      "wallMs": 2178.5,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 3.8673399127840256,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 2178.3600000000006,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 2177.4399999999987,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paragraph-2",
+      "wallMs": 2152.0600000000013,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 3.914853675083406,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 2151.9199999999983,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 2150.459999999999,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sentences-2",
+      "wallMs": 3329.220000000001,
+      "audioSeconds": 8.725000000000001,
+      "realtimeFactor": 2.6207339857384007,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 3329.0800000000017,
+          "samples": [
+            {
+              "chars": 32,
+              "synthesisMs": 1027.7000000000007,
+              "audioSeconds": 2.35,
+              "peak": 0.4958280920982361,
+              "rms": 0.06860500217819943
+            },
+            {
+              "chars": 37,
+              "synthesisMs": 1025.0200000000004,
+              "audioSeconds": 2.45,
+              "peak": 0.4276159405708313,
+              "rms": 0.06847619382362334
+            },
+            {
+              "chars": 65,
+              "synthesisMs": 1275.380000000001,
+              "audioSeconds": 3.925,
+              "peak": 0.8084080815315247,
+              "rms": 0.06895322853917514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "one-worker-two-passages",
+      "wallMs": 4363,
+      "audioSeconds": 16.85,
+      "realtimeFactor": 3.862021544808618,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 4362.880000000001,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 2140.2000000000007,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            },
+            {
+              "chars": 136,
+              "synthesisMs": 2220.380000000001,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "second-worker-warmup",
+      "wallMs": 12724.36,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 0.6621158156480954,
+      "outputs": [
+        {
+          "loadMs": 5683.28,
+          "elapsedMs": 12598.38,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 6913.500000000001,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "two-workers-two-passages-1",
+      "wallMs": 3627.739999999998,
+      "audioSeconds": 16.85,
+      "realtimeFactor": 4.6447650603406005,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 3287.7599999999948,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 3286.0999999999985,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        },
+        {
+          "loadMs": 0,
+          "elapsedMs": 3627.5999999999985,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 3626.7000000000007,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "two-workers-two-passages-2",
+      "wallMs": 3708.9199999999983,
+      "audioSeconds": 16.85,
+      "realtimeFactor": 4.543101495853242,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 3708.779999999999,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 3707.3199999999997,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        },
+        {
+          "loadMs": 0,
+          "elapsedMs": 3508.58,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 3507.1600000000017,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "one-worker-two-passages-2",
+      "wallMs": 4391.219999999994,
+      "audioSeconds": 16.85,
+      "realtimeFactor": 3.837202417551392,
+      "outputs": [
+        {
+          "loadMs": 0,
+          "elapsedMs": 4391.059999999998,
+          "samples": [
+            {
+              "chars": 136,
+              "synthesisMs": 2215.459999999999,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            },
+            {
+              "chars": 136,
+              "synthesisMs": 2173.159999999996,
+              "audioSeconds": 8.425,
+              "peak": 0.6101781129837036,
+              "rms": 0.07390030586459712
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "browser": "firefox/156.0.1",
+  "ok": true
+}

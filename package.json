@@ -1,0 +1,71 @@
+{
+  "name": "pandrator-static",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static, fully local EPUB/TXT to audiobook application (browser edition of Pandrator)",
+  "scripts": {
+    "fixtures:build": "node tests/fixtures/build-fixtures.mjs",
+    "pack-python": "node scripts/pack-python.mjs",
+    "assets:prepare": "node scripts/pack-python.mjs && node scripts/stage-runtime-assets.mjs && node scripts/stage-tts-assets.mjs && node scripts/stage-supertonic-assets.mjs && node scripts/stage-phonon-assets.mjs",
+    "check": "svelte-check --tsconfig ./tsconfig.json --config ./vite.config.ts",
+    "dev": "vite",
+    "lint": "eslint . && prettier --check .",
+    "build": "npm run assets:prepare && vite build",
+    "preview:static": "node scripts/serve-static.mjs dist --port 4173 --cross-origin-isolated",
+    "test:unit": "vitest run --config vitest.unit.config.ts",
+    "test": "npm run test:unit && npm run test:wasm && npm run test:integration",
+    "test:wasm": "vitest run --config vitest.wasm.config.ts",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:e2e": "playwright test",
+    "test:tts-real": "node scripts/run-tts-real.mjs",
+    "test:webgpu": "node scripts/run-webgpu.mjs",
+    "test:soak": "node scripts/run-soak.mjs",
+    "test:realbook": "node scripts/run-realbook.mjs",
+    "test:firefox-gpu": "node scripts/run-firefox.mjs",
+    "test:firefox-book": "node scripts/run-firefox-book.mjs",
+    "test:firefox-gpu-audit": "node scripts/run-firefox-gpu-audit.mjs",
+    "test:unit:fast": "vitest run --config vitest.unit.config.ts --exclude tests/unit/token-budget.test.ts --exclude tests/unit/staged-model-integrity.test.ts",
+    "test:unit:assets": "vitest run --config vitest.unit.config.ts tests/unit/token-budget.test.ts tests/unit/staged-model-integrity.test.ts",
+    "test:contract": "python3 -S tests/contract.py"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "@mediabunny/aac-encoder": "^1.60.0",
+    "@mediabunny/mp3-encoder": "1.60.0",
+    "idb": "8.0.3",
+    "kokoro-js": "1.2.1",
+    "mediabunny": "^1.60.0",
+    "onnxruntime-web": "1.30.0",
+    "pdfjs-dist": "^6.3.289",
+    "phonon-tts": "0.10.2",
+    "pyodide": "314.0.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.61.1",
+    "@sveltejs/vite-plugin-svelte": "6.2.4",
+    "@types/node": "26.1.2",
+    "eslint": "10.8.0",
+    "eslint-plugin-svelte": "3.22.0",
+    "fake-indexeddb": "6.2.5",
+    "globals": "17.8.0",
+    "prettier": "3.9.6",
+    "prettier-plugin-svelte": "4.1.1",
+    "puppeteer-core": "25.12.0",
+    "svelte": "5.56.4",
+    "svelte-check": "4.7.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.65.0",
+    "vite": "7.3.6",
+    "vitest": "3.2.7"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "protobufjs@7.6.6": true
+  },
+  "overrides": {
+    "onnxruntime-web": "$onnxruntime-web",
+    "onnxruntime-common": "1.30.0"
+  }
+}

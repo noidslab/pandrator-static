@@ -1,0 +1,147 @@
+{
+  "date": "2026-09-27",
+  "browser": "firefox/156.0.1",
+  "gpu": "NVIDIA GeForce RTX 3070 (native Win32_VideoController query)",
+  "rootPid": 6300,
+  "activeGpuPid": 16040,
+  "method": "Native Windows GPU Engine counters restricted to descendants of the isolated test Firefox; production worker dispatch instrumentation; four short requests.",
+  "requests": [
+    {
+      "index": 0,
+      "started": 1790540035870,
+      "finished": 1790540052097,
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 5359,
+      "synthesisMs": 10474,
+      "maxAbsSample": 0.5853661894798279,
+      "sampleCount": 210000,
+      "audit": {
+        "dispatches": 4298,
+        "submissions": 789,
+        "adapter": {
+          "vendor": "",
+          "architecture": "",
+          "device": "",
+          "description": ""
+        },
+        "errors": []
+      }
+    },
+    {
+      "index": 1,
+      "started": 1790540052097,
+      "finished": 1790540054947,
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 0,
+      "synthesisMs": 2846,
+      "maxAbsSample": 0.5853661894798279,
+      "sampleCount": 210000,
+      "audit": {
+        "dispatches": 4298,
+        "submissions": 290,
+        "adapter": {
+          "vendor": "",
+          "architecture": "",
+          "device": "",
+          "description": ""
+        },
+        "errors": []
+      }
+    },
+    {
+      "index": 2,
+      "started": 1790540054947,
+      "finished": 1790540057683,
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 0,
+      "synthesisMs": 2732,
+      "maxAbsSample": 0.5853661894798279,
+      "sampleCount": 210000,
+      "audit": {
+        "dispatches": 4298,
+        "submissions": 290,
+        "adapter": {
+          "vendor": "",
+          "architecture": "",
+          "device": "",
+          "description": ""
+        },
+        "errors": []
+      }
+    },
+    {
+      "index": 3,
+      "started": 1790540057683,
+      "finished": 1790540060381,
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 0,
+      "synthesisMs": 2694,
+      "maxAbsSample": 0.5853661894798279,
+      "sampleCount": 210000,
+      "audit": {
+        "dispatches": 4298,
+        "submissions": 290,
+        "adapter": {
+          "vendor": "",
+          "architecture": "",
+          "device": "",
+          "description": ""
+        },
+        "errors": []
+      }
+    }
+  ],
+  "warmEngineSamples": [
+    {
+      "timestamp": 1790540053748,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 84.47824066369193
+    },
+    {
+      "timestamp": 1790540054921,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 75.33751380674748
+    },
+    {
+      "timestamp": 1790540056091,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 78.22741129854982
+    },
+    {
+      "timestamp": 1790540057266,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 70.1641252033094
+    },
+    {
+      "timestamp": 1790540058422,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 83.55948668175695
+    },
+    {
+      "timestamp": 1790540059551,
+      "engine": "pid_16040_luid_0x00000000_0x00012630_phys_0_eng_10_engtype_graphics_1",
+      "percent": 89.0097837036231
+    }
+  ],
+  "warmMeanPercent": 80.12942689294644,
+  "warmPeakPercent": 89.0097837036231,
+  "idleAfterPercent": 0,
+  "engine": "physical GPU 0, engine 10, Graphics_1",
+  "totalRequestsWallSeconds": 24.511,
+  "result": "GPU is active and substantially utilized. No evidence of an incorrect GPU setting or cap for this workload.",
+  "limits": [
+    "Small workload sample, not proof of globally optimal throughput.",
+    "Firefox hid GPUAdapterInfo identity fields; GPU model was independently read from native Windows.",
+    "Counter timestamp includes process-tree collection overhead; aggregate uses interior warm samples.",
+    "No production inference settings changed."
+  ],
+  "rawEvidence": "/tmp/pandrator-gpu-audit/report.json"
+}

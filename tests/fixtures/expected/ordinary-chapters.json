@@ -1,0 +1,18 @@
+{
+  "fixture": "ordinary-chapters.epub",
+  "result": {
+    "category": "normal",
+    "errorCode": null,
+    "errorType": null,
+    "message": "EPUB narrative text was extracted.",
+    "ok": true,
+    "probe": {
+      "encryptedNarrativeResources": [],
+      "imageCount": 0,
+      "narrativeDocumentCount": 2,
+      "rawVisibleTextChars": 0
+    },
+    "text": "[[Chapter]]Chapter One\n\n\n\nThe seed rested beneath the frost line all winter, patient and unremarkable, waiting for the particular morning when the soil finally loosened its grip.\n\n\n\n“You cannot hurry a root,” the gardener said, tapping his spade against the stone border. Dr. Alves had written the same thing in her 1998 field guide, though nobody in the village owned a copy.\n\n\n\nBy March the first green thread had found the light, thin as a whisper and twice as stubborn.\n\n[[Chapter]]Chapter Two\n\n\n\nThe storm arrived without ceremony, dropping eighty millimetres of rain between dusk and the small hours, and the young oak drank every drop it could hold.\n\n\n\nBy morning the lane had vanished under a brown sheet, and the old footbridge lay on its side like a tired animal.\n\n\n\n“Hold fast,” the gardener told the tree, which was nonsense, of course, but the tree held fast anyway."
+  },
+  "forbiddenModules": []
+}

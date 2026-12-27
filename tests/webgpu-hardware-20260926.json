@@ -1,0 +1,61 @@
+{
+  "date": "2026-09-26",
+  "branch": "static-audiobook-iteration5",
+  "base_commit": "5e68ecc3",
+  "browser": "Edge 154.0.4258.37 (headless, Windows)",
+  "gpu": "NVIDIA GeForce RTX 3070 (nvidia-smi), NVIDIA Ampere (WebGPU adapter)",
+  "driver": "581.57",
+  "crossOriginIsolated": true,
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "text": "This is a real speech synthesis test. The browser should use the selected processor.",
+  "webgpu": {
+    "precision": "fp32",
+    "engineLoadMs": 5607,
+    "synthesisMs": 4783,
+    "durationSeconds": 5.725,
+    "peak": 0.5505102276802063,
+    "rms": 0.07055572387014523,
+    "devices": 1,
+    "computeDispatches": 2088,
+    "queueSubmissions": 650,
+    "isFallbackAdapter": false,
+    "uncapturedErrors": [],
+    "deviceLosses": []
+  },
+  "wasm": {
+    "precision": "q8",
+    "engineLoadMs": 2667,
+    "synthesisMs": 7820,
+    "durationSeconds": 5.7,
+    "peak": 0.4967248737812042,
+    "rms": 0.06972814856480647,
+    "devices": 0,
+    "computeDispatches": 0,
+    "queueSubmissions": 0
+  },
+  "uiFallback": {
+    "failureInjected": "invalid FP32 ONNX response, HEAD unchanged",
+    "backend": "wasm",
+    "engineLoadMs": 2419,
+    "synthesisMs": 8751,
+    "durationSeconds": 6.275,
+    "peak": 0.545806884765625,
+    "rms": 0.06911837474185996,
+    "subsequentPreviewPassed": true,
+    "failedGpuModelLoadsAcrossTwoPreviews": 1
+  },
+  "command": "TTS_CDP_ENDPOINT=http://127.0.0.1:9225 node scripts/run-webgpu.mjs (Windows Node 22.16.0, native Edge, isolated temporary profile)",
+  "outcome": "PASS",
+  "sha256": {
+    "web-browser/dist/assets/tts.worker-DPbkJXJL.js": "a069c8d22040588cf5573eccec7bbfbf94640c9aec3c95ebebfcd546bc0c8c6a",
+    "web-browser/dist/assets/kokoro.web-Djn1HEvv.js": "5419587f5af7f9f92e2557a520a04874e3a3d226cd0a5ceceb120f4593ae16ee",
+    "web-browser/src/workers/tts.worker.ts": "a759f5667b5e1dcb7ed928eb13fa1cd1903aba0e6b91a599db412c50f4a5fe76",
+    "web-browser/src/lib/tts/tts.ts": "b433c07898e59ca3b198944e1f19af20e5c204bf8623f90f3a2c74857e81666f",
+    "web-browser/src/lib/tts/backend-selection.ts": "9a670413e66cc13108778f37910a7a7b02a8c2f9f32ae783c68e54cbd27ab868",
+    "web-browser/src/lib/jobs/engine.ts": "ecb8c3ae17c969abb149ac20df41b37c11043375e1f8d263dee2a301d74ac1ea",
+    "web-browser/scripts/run-webgpu.mjs": "1286d6eb00e3c698ad9c525220800a0e0056d8b3ef30002dfdaa3cac6670415e"
+  }
+}

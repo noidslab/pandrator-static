@@ -1,0 +1,72 @@
+{
+  "upstream": "https://github.com/lukaszliniewicz/Pandrator",
+  "revision": "5143bbb53c008b7974d4f5e95aa6d89031248d94",
+  "license": "MIT",
+  "policy": "Independent snapshot. This project owns updates and adapter compatibility; no upstream release or CI obligation.",
+  "files": [
+    {
+      "path": "pandrator/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pandrator/browser_core/__init__.py",
+      "sha256": "aeb07b02ec142d3572b5436c1f3fec09cda00464649f1f18e3f7d617021c068d"
+    },
+    {
+      "path": "pandrator/browser_core/api.py",
+      "sha256": "7b8d63611846c577428e1179d603396c316934a4fdbd8f0cf858e28092c0f70c"
+    },
+    {
+      "path": "pandrator/browser_core/markup_importers.py",
+      "sha256": "d6cbeee59f293db23c2b662e50d987e37aa41ffd52348b68e3a225814237319e"
+    },
+    {
+      "path": "pandrator/logic/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pandrator/logic/audiobook_chunking.py",
+      "sha256": "2a3b2dca9d1d1caf24a7061b9d1e409b12743a1a5f1c1911b7129e5fc04ba22b"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/__init__.py",
+      "sha256": "1837ef8a8b01b6bb74addba668aee2cf2a63262e2c01da9bd2ca1af37a9d39db"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/__init__.py",
+      "sha256": "1b98513fe1026b064c56cf0db58c0395cb244441e3eaa486a0384bc26cd9a398"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/boilerplate.py",
+      "sha256": "2657a51b4fe2c1b48a0c8f9c8e8552ca4dde57aab49701fc97a041af26d98965"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/chapters.py",
+      "sha256": "d2f0632aba8768cf35b54fc057d8b3b7c590863327117bb352cdd90b4444d445"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/diagnostics.py",
+      "sha256": "e66afbd8d72b418fd439572d33a11aab7209ba989b3e5d41880cee12bd51ec34"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/footnotes.py",
+      "sha256": "290dc3e0972bc8ff7b2f72288e3498b0b669489031b532b43829c1a51486fa74"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/illustrations.py",
+      "sha256": "87ebbb46e08b44d8361f24ed0fc1fa21a1c7296ae956bc90ce0969c50e4cd10d"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/parser.py",
+      "sha256": "fa26631629cf90ecf1dd970808e930041aad833f3db96034a39bfd60403ccbfd"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/text_segments.py",
+      "sha256": "e88146d56902be4a0787fbbd8a10c18e604c15d3eb259848157f54c15abbb6b2"
+    },
+    {
+      "path": "pandrator/logic/source_cleaning/deterministic/toc.py",
+      "sha256": "099209511c2853d02c9b0c8f728fc89b63d9e151f3ce937a7d02a49c0b82fb44"
+    }
+  ]
+}

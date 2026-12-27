@@ -1,0 +1,110 @@
+name: Static runtime qualification
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/runtime.yml'
+      - 'package*.json'
+      - 'vite.config.ts'
+      - 'playwright.config.ts'
+      - 'src/workers/**'
+      - 'src/lib/tts/**'
+      - 'src/lib/audio/**'
+      - 'src/lib/assets/**'
+      - 'src/lib/jobs/**'
+      - 'src/lib/storage/**'
+      - 'src/lib/offline.ts'
+      - 'src/lib/capabilities.ts'
+      - 'src/lib/components/SpeechPreview.svelte'
+      - 'src/lib/components/steps/GenerateStep.svelte'
+      - 'src/lib/components/steps/ListenStep.svelte'
+      - 'src/lib/components/steps/ExportStep.svelte'
+      - 'public/sw.js'
+      - 'scripts/stage-*.mjs'
+      - 'scripts/cache-versions.mjs'
+      - 'scripts/kokoro-assets.lock.json'
+      - 'scripts/serve-static.mjs'
+      - 'scripts/run-tts-real.mjs'
+      - 'tests/e2e/**'
+      - 'tests/unit/token-budget.test.ts'
+      - 'tests/unit/staged-model-integrity.test.ts'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/runtime.yml'
+      - 'package*.json'
+      - 'vite.config.ts'
+      - 'playwright.config.ts'
+      - 'src/workers/**'
+      - 'src/lib/tts/**'
+      - 'src/lib/audio/**'
+      - 'src/lib/assets/**'
+      - 'src/lib/jobs/**'
+      - 'src/lib/storage/**'
+      - 'src/lib/offline.ts'
+      - 'src/lib/capabilities.ts'
+      - 'src/lib/components/SpeechPreview.svelte'
+      - 'src/lib/components/steps/GenerateStep.svelte'
+      - 'src/lib/components/steps/ListenStep.svelte'
+      - 'src/lib/components/steps/ExportStep.svelte'
+      - 'public/sw.js'
+      - 'scripts/stage-*.mjs'
+      - 'scripts/cache-versions.mjs'
+      - 'scripts/kokoro-assets.lock.json'
+      - 'scripts/serve-static.mjs'
+      - 'scripts/run-tts-real.mjs'
+      - 'tests/e2e/**'
+      - 'tests/unit/token-budget.test.ts'
+      - 'tests/unit/staged-model-integrity.test.ts'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qualify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: public/models/kokoro/onnx
+          key: ${{ runner.os }}-kokoro-${{ hashFiles('scripts/kokoro-assets.lock.json') }}
+          restore-keys: ${{ runner.os }}-kokoro-
+      - name: Build and validate runtime assets
+        run: |
+          npm run build
+          node scripts/pack-python.mjs --check
+          node scripts/stage-runtime-assets.mjs --check
+          node scripts/stage-tts-assets.mjs --check
+          npm run test:unit:assets
+      - name: Production browser workflows
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Short real CPU synthesis and warm setup reuse
+        env:
+          TTS_EXPECT_BACKEND: wasm
+        run: npm run test:tts-real
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: static-runtime-failures
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7

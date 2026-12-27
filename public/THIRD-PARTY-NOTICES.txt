@@ -1,0 +1,77 @@
+Third-party notices — Pandrator Browser Edition (static build)
+==============================================================
+
+This directory is a fully static build. The notices below cover the
+third-party components shipped in it (M10.10). Machine-readable model
+license entries also live in models/kokoro/MANIFEST.json -> licenses[]
+and in src/lib/assets/model-manifest.ts.
+
+Model and voice assets (models/kokoro/)
+---------------------------------------
+Kokoro-82M ONNX weights and voice files
+  Source: https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+  Revision: 1939ad2a8e416c0acfeecc08a694d14ef25f2231 (pinned, SHA-256 verified)
+  License: Apache-2.0
+
+Supertonic 3 voices (models/supertonic/)
+----------------------------------------
+Supertonic 3 ONNX weights and voice styles, unmodified
+  Source: https://huggingface.co/Supertone/supertonic-3
+  Revision: 3cadd1ee6394adea1bd021217a0e650ede09a323 (pinned, SHA-256 verified)
+  License: BigScience OpenRAIL-M, full text in models/supertonic/LICENSE.txt
+  Use of these voices is subject to the restrictions in Attachment A of that
+  licence. Among others: do not use them unlawfully, to harm or deceive
+  people, or to impersonate someone without consent, and say that the audio
+  is computer-generated when you share it. Anyone you pass the model on to
+  must receive the licence and is bound by the same restrictions.
+The call sequence and text clean-up follow the Supertonic reference code
+  (https://github.com/supertone-inc/supertonic): MIT, Copyright (c) Supertone Inc.
+
+Phonon 31M voices (models/phonon/)
+----------------------------------
+Phonon 31M English weights and tokenizer, by Gradium, unmodified
+  Source: https://huggingface.co/gradium/phonon-31m-en
+  Revision: 92741c5b07d085ff840e26fea8ce43110b87852f (pinned, SHA-256 verified)
+Phonon voices, by Gradium, unmodified
+  Source: https://huggingface.co/gradium/phonon-voices
+  Revision: 6eb682034a8b7ddf8b0cc14664975b93f1bcb403 (pinned, SHA-256 verified)
+  License (both): Apache-2.0, full text in models/phonon/LICENSE.txt
+  Phonon builds on Pocket TTS and the Mimi codec by Kyutai.
+phonon-tts 0.10.2 (models/phonon/runtime/), by Gradium, unmodified
+  License: MIT OR Apache-2.0; licences of the components inside it are in
+  models/phonon/THIRD-PARTY-LICENSES.md
+
+Runtime JavaScript
+------------------
+kokoro-js 1.2.1                          Apache-2.0
+  Bundled phonemizer / espeak NG-derived voice data: GPL-3.0-or-later
+  (the espeak NG data is distributed with kokoro-js; its license text is
+  reproduced in models/kokoro/MANIFEST.json -> licenses[])
+espeak NG (data via kokoro-js)           GPL-3.0-or-later
+@huggingface/transformers (staged)       Apache-2.0
+onnxruntime-web (pinned dev build)       MIT
+mediabunny 1.60.0                        MPL-2.0
+@mediabunny/aac-encoder 1.60.0           MPL-2.0
+  Contains the AAC encoder of FFmpeg, compiled to WebAssembly:
+  LGPL-2.1-or-later, https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+@mediabunny/mp3-encoder 1.60.0           MPL-2.0
+  Contains the LAME MP3 encoder, compiled to WebAssembly:
+  LGPL-2.0-or-later, https://www.gnu.org/licenses/old-licenses/lgpl-2.0.html
+  These packages are distributed unmodified. Source code, including how the
+  WebAssembly is built: https://github.com/Vanilagy/mediabunny
+pyodide 314.0.7                          MPL-2.0
+  Interpreter runtime under runtime/ (pyodide.asm.wasm, python_stdlib.zip)
+  Mozilla Public License 2.0: https://www.mozilla.org/en-US/MPL/2.0/
+idb 8.0.3                                ISC
+Svelte / Vite runtime shims (if present) MIT
+
+Build-time only (not shipped in this directory)
+-----------------------------------------------
+@playwright/test                         Apache-2.0
+Vite, Svelte, ESLint, Prettier toolchain  MIT / Apache-2.0 (dev)
+Python packages packed into the wheel     see their upstream licenses
+  (standard EPUB/typography helpers staged by scripts/pack-python.mjs)
+
+Fonts
+-----
+None bundled; the UI uses system fonts.

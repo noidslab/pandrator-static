@@ -1,0 +1,11 @@
+{
+  "at": "2026-09-28T00:40:54.526Z",
+  "results": [
+    {
+      "dtype": "fp16",
+      "samples": [],
+      "error": "Error: failed to call OrtRun(). ERROR_CODE: 1, ERROR_MESSAGE: /mnt/azure_nvme_temp/_work/1/s/onnxruntime/core/providers/webgpu/buffer_manager.cc:605 void onnxruntime::webgpu::BufferManager::Download(WGPUBuffer, void *, size_t) const [ONNXRuntimeError] : 1 : FAIL : Failed to create a WebGPU compute pipeline: ShaderModule with 'Clip' label is invalid\n"
+    }
+  ],
+  "browser": "firefox/156.0.1"
+}

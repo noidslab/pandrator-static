@@ -1,0 +1,202 @@
+{
+  "at": "2026-09-29T00:06:14.411Z",
+  "concurrentUserGpuWork": true,
+  "results": [
+    {
+      "label": "warmup",
+      "mode": "normal",
+      "elapsedMs": 14781.22,
+      "cacheSetupMs": 0,
+      "samples": [
+        {
+          "elapsedMs": 10764.300000000001,
+          "preparationMs": 77.55999999999949,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 4014.0999999999985,
+          "preparationMs": 68.88000000000102,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 1.1737867374952813
+    },
+    {
+      "label": "baseline-1",
+      "mode": "normal",
+      "elapsedMs": 5484.32,
+      "cacheSetupMs": 0,
+      "samples": [
+        {
+          "elapsedMs": 2713.6399999999994,
+          "preparationMs": 59.38000000000102,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2767.5,
+          "preparationMs": 18.5,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.1635644893076993
+    },
+    {
+      "label": "cached-1",
+      "mode": "cached",
+      "elapsedMs": 5407.059999999998,
+      "cacheSetupMs": 92.04000000000087,
+      "samples": [
+        {
+          "elapsedMs": 2659.119999999999,
+          "preparationMs": 0,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2745.699999999997,
+          "preparationMs": 0,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.2087677961775913
+    },
+    {
+      "label": "ahead-1",
+      "mode": "ahead",
+      "elapsedMs": 5623.979999999996,
+      "cacheSetupMs": 0,
+      "samples": [
+        {
+          "elapsedMs": 2849.3799999999974,
+          "preparationMs": 63.55999999999767,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2771.279999999999,
+          "preparationMs": 48.54000000000087,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.0850038584774504
+    },
+    {
+      "label": "ahead-2",
+      "mode": "ahead",
+      "elapsedMs": 5661.259999999995,
+      "cacheSetupMs": 0,
+      "samples": [
+        {
+          "elapsedMs": 2824.0599999999977,
+          "preparationMs": 76.91999999999825,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2834.459999999999,
+          "preparationMs": 48.0199999999968,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.0646887795296482
+    },
+    {
+      "label": "cached-2",
+      "mode": "cached",
+      "elapsedMs": 5541.580000000002,
+      "cacheSetupMs": 0.01999999999679858,
+      "samples": [
+        {
+          "elapsedMs": 2702.800000000003,
+          "preparationMs": 0,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2836.699999999997,
+          "preparationMs": 0,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.130876031745458
+    },
+    {
+      "label": "baseline-2",
+      "mode": "normal",
+      "elapsedMs": 5659.220000000001,
+      "cacheSetupMs": 0,
+      "samples": [
+        {
+          "elapsedMs": 2814.720000000001,
+          "preparationMs": 82.16000000000349,
+          "tokens": 138,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "elapsedMs": 2842.239999999998,
+          "preparationMs": 25.020000000004075,
+          "tokens": 144,
+          "samples": 214200,
+          "audioSeconds": 8.925,
+          "peak": 0.6544302701950073,
+          "rms": 0.07489306542635553
+        }
+      ],
+      "realtimeFactor": 3.065793519248235
+    },
+    {
+      "label": "batch-size-two",
+      "error": "Error: failed to call OrtRun(). ERROR_CODE: 2, ERROR_MESSAGE: Got invalid dimensions for input: input_ids for the following indices\n index: 0 Got: 2 Expected: 1\n Please fix either the inputs/outputs or the model.",
+      "mode": "batch-probe"
+    }
+  ],
+  "browser": "firefox/156.0.1",
+  "ok": true
+}

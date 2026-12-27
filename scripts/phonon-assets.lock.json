@@ -1,0 +1,250 @@
+{
+  "modelRepo": "gradium/phonon-31m-en",
+  "revision": "92741c5b07d085ff840e26fea8ce43110b87852f",
+  "voicesRepo": "gradium/phonon-voices",
+  "voicesRevision": "6eb682034a8b7ddf8b0cc14664975b93f1bcb403",
+  "runtime": "phonon-tts@0.10.2",
+  "verification": "Confirmed on 2026-12-26: weights and voices against the LFS digests Hugging Face lists for these revisions, the runtime against the npm integrity hash in package-lock.json. config.json and tokenizer.json are pinned as downloaded over HTTPS from the same revision.",
+  "files": {
+    "config.json": {
+      "repo": "model",
+      "from": "config.json",
+      "bytes": 4634,
+      "sha256": "b5d0f88353638370d94035b7d73d7d6577c0554d78f8d7ecfd40490aae39ae85"
+    },
+    "model.q8.gguf": {
+      "repo": "model",
+      "from": "model.q8.gguf",
+      "bytes": 64512352,
+      "sha256": "a7d9aad2cd6dc66473f24a08bc6d2939030ef4d751ef82349361fbef3272dbae"
+    },
+    "tokenizer.json": {
+      "repo": "model",
+      "from": "tokenizer.json",
+      "bytes": 277967,
+      "sha256": "691a00068fa7b989f2f3e5ae5daa2d1a5bb319f2d5360deafcfb19a8bb6e7936"
+    },
+    "voices/bryony.safetensors": {
+      "repo": "voices",
+      "from": "voices/gfP44RlHwr2kEwk7.safetensors",
+      "bytes": 256136,
+      "sha256": "bcc207a73b7885e45b49ab633d3377a10158292e3a7cef9cd6764ad107f1cb9b"
+    },
+    "voices/delia.safetensors": {
+      "repo": "voices",
+      "from": "voices/nGzMHMPAWGaJFHOo.safetensors",
+      "bytes": 256136,
+      "sha256": "a0c3dcb91b2247eca56536be9ae8e8becc1c807b1136c5fe101552d6a155b24a"
+    },
+    "voices/edwin.safetensors": {
+      "repo": "voices",
+      "from": "voices/zUCxzrOrugTSis03.safetensors",
+      "bytes": 256136,
+      "sha256": "ff1d0735b8b45710462b1d1f846da040f970c6eb62c7c2f36dbfb8e5bde74f1e"
+    },
+    "voices/everly.safetensors": {
+      "repo": "voices",
+      "from": "voices/vjFyp2BcCyTlUmYb.safetensors",
+      "bytes": 256136,
+      "sha256": "958ea94da14f46dd48c7f64adac11ed2ad2aa45f7ccd165dfebab5272664402e"
+    },
+    "voices/hadley.safetensors": {
+      "repo": "voices",
+      "from": "voices/bXwrkHhURL1VFJdG.safetensors",
+      "bytes": 256136,
+      "sha256": "a879938aa9a2df0a8220bdadef88137929f71e887bd91e7db205bd5fa11661d2"
+    },
+    "voices/harper.safetensors": {
+      "repo": "voices",
+      "from": "voices/4SZHfMpw-p46Ywgs.safetensors",
+      "bytes": 256136,
+      "sha256": "6b3da6e2d796a20c51af892c482bd6509fb88267a221aff83c870843dee2a123"
+    },
+    "voices/hugh.safetensors": {
+      "repo": "voices",
+      "from": "voices/YyKcxPG7iIgS3jsK.safetensors",
+      "bytes": 256136,
+      "sha256": "3169d74b47a54d1eb15e4c243f56393abe9fe90c7e1c308ecf96ee67618b152a"
+    },
+    "voices/imogen.safetensors": {
+      "repo": "voices",
+      "from": "voices/gDT1nz7Ie36ZhL-C.safetensors",
+      "bytes": 256136,
+      "sha256": "1980ab3c35fa98a25b5f3b5e643fd852e14ca8a12a4a26b06aaf1abf2a8c68b1"
+    },
+    "voices/miles.safetensors": {
+      "repo": "voices",
+      "from": "voices/d9XCyhjo4JhkHF1d.safetensors",
+      "bytes": 256136,
+      "sha256": "eab20e4f159b48cfbc01b1885804e24f681f80e7a64f909182763a4e3361bee8"
+    },
+    "voices/preston.safetensors": {
+      "repo": "voices",
+      "from": "voices/qIxlZ7Ei8KvWlyQH.safetensors",
+      "bytes": 256136,
+      "sha256": "6e04b84d3ae8751b22bca0a4f63936f9cb648f4f2182b2d0788071ea1c0b68a1"
+    },
+    "voices/spencer.safetensors": {
+      "repo": "voices",
+      "from": "voices/JOW0vchyswkQUMDS.safetensors",
+      "bytes": 256136,
+      "sha256": "cc9ac1107b0ffce282374a19beb7bfa95847724e6b7afbac991b4ae4277d5e6d"
+    },
+    "voices/sterling.safetensors": {
+      "repo": "voices",
+      "from": "voices/6MFfc37kq0sBjBjy.safetensors",
+      "bytes": 256136,
+      "sha256": "0447c106505097813fd0101518973934e288341b187adbfb2d0bf9b4c9a0c02e"
+    },
+    "runtime/client.js": {
+      "repo": "npm",
+      "from": "client.js",
+      "bytes": 4946,
+      "sha256": "11effb4d55c3640acb9ee05d9462f36c468a0f834fdce104aa68056448af1460"
+    },
+    "runtime/device.js": {
+      "repo": "npm",
+      "from": "device.js",
+      "bytes": 3251,
+      "sha256": "db390629ec99f1ac53c4fa03a69f687adb11e0c4c53373184387f331e3b4ec38"
+    },
+    "runtime/fetch.js": {
+      "repo": "npm",
+      "from": "fetch.js",
+      "bytes": 4622,
+      "sha256": "fe28ae73b476a1b014098843335141efad3a943c98939a72d2d907ee4596582c"
+    },
+    "runtime/gpu/codec.js": {
+      "repo": "npm",
+      "from": "gpu/codec.js",
+      "bytes": 11486,
+      "sha256": "a24019481c4ce1514dfe22538afcb512614e746f60e02452f41bc58047ecab94"
+    },
+    "runtime/gpu/dispatch.js": {
+      "repo": "npm",
+      "from": "gpu/dispatch.js",
+      "bytes": 4609,
+      "sha256": "40eb25be815281defcd79e57e25379d382f8cf7df971578dd9dae6f86605a2c4"
+    },
+    "runtime/gpu/engine.js": {
+      "repo": "npm",
+      "from": "gpu/engine.js",
+      "bytes": 19895,
+      "sha256": "f0790bf92cd8fbbee767adcb6026d75e02401ca4cae25522bb110eedbf41f6b8"
+    },
+    "runtime/gpu/gguf.js": {
+      "repo": "npm",
+      "from": "gpu/gguf.js",
+      "bytes": 4048,
+      "sha256": "bd3f277d0357c0b7ba1e16edae38a5d6fba43980293ef1ae0e2986160046f126"
+    },
+    "runtime/gpu/kernels.js": {
+      "repo": "npm",
+      "from": "gpu/kernels.js",
+      "bytes": 55334,
+      "sha256": "6867d1702ae6fcbf406552dac8668414a62ed80b7a24cc22513b7383664d7a93"
+    },
+    "runtime/gpu/lm.js": {
+      "repo": "npm",
+      "from": "gpu/lm.js",
+      "bytes": 9557,
+      "sha256": "2aa526ca276f20b7e661b1f0f0ab2454c39c7c7b744e3af598120b144c005d7c"
+    },
+    "runtime/gpu/support.js": {
+      "repo": "npm",
+      "from": "gpu/support.js",
+      "bytes": 7090,
+      "sha256": "6d08fb1c5db33d3e7a2a5f79e67ff504d9818a0460993204e58d67d2032f1647"
+    },
+    "runtime/gpu/weights.js": {
+      "repo": "npm",
+      "from": "gpu/weights.js",
+      "bytes": 13458,
+      "sha256": "d1c37634fd7b2d75e808d4eb3c508c02f8280a30620f2b4f2cf12aa7d67f93b5"
+    },
+    "runtime/hub.js": {
+      "repo": "npm",
+      "from": "hub.js",
+      "bytes": 5694,
+      "sha256": "eb500b1096901747d3fd57d2ebd687b4ea22a1432eeb73c4db655964ec8fcdfe"
+    },
+    "runtime/index.js": {
+      "repo": "npm",
+      "from": "index.js",
+      "bytes": 13868,
+      "sha256": "ad7cbc4e08204c5e605e7536514bdb5007ea25141756bbb3db5a5c8f2c4e9fc3"
+    },
+    "runtime/simd.js": {
+      "repo": "npm",
+      "from": "simd.js",
+      "bytes": 894,
+      "sha256": "002ae86d173038fe83449b623510c2e697f3837e3a9f39c2c7445525efd9fb3b"
+    },
+    "runtime/stt.js": {
+      "repo": "npm",
+      "from": "stt.js",
+      "bytes": 6617,
+      "sha256": "89ecdeb52411b3b630aa70b0952adde77c347692a6ca81868378d266d6b57571"
+    },
+    "runtime/threads.js": {
+      "repo": "npm",
+      "from": "threads.js",
+      "bytes": 1664,
+      "sha256": "19782737d03b71e028b7924d80cd5d14820f23e28ca352e65975c1a0dfccea0f"
+    },
+    "runtime/wasm-threads/phonon_tts.js": {
+      "repo": "npm",
+      "from": "wasm-threads/phonon_tts.js",
+      "bytes": 47645,
+      "sha256": "90d44fe88bccb3da9b4253add018183af5745340ee60d54b52d869cb3f5aadca"
+    },
+    "runtime/wasm-threads/phonon_tts_simd_bg.wasm": {
+      "repo": "npm",
+      "from": "wasm-threads/phonon_tts_simd_bg.wasm",
+      "bytes": 5473270,
+      "sha256": "df51ce0d006e7ef638df12ab78f4f357effc39226f6c428995c4f92849511e91"
+    },
+    "runtime/wasm-threads/snippets/wasm-bindgen-rayon-38edf6e439f6d70d/src/workerHelpers.js": {
+      "repo": "npm",
+      "from": "wasm-threads/snippets/wasm-bindgen-rayon-38edf6e439f6d70d/src/workerHelpers.js",
+      "bytes": 4560,
+      "sha256": "cbdef38f2155f8f5b243bb6bf113706c1a26c911833b19de4bc85b9cccbab94f"
+    },
+    "runtime/wasm/phonon_tts.js": {
+      "repo": "npm",
+      "from": "wasm/phonon_tts.js",
+      "bytes": 38374,
+      "sha256": "eb82e51be84ef9771ccd64faf9eaf8f9546dfaab0cb21fceb2b4b85e3da2879f"
+    },
+    "runtime/wasm/phonon_tts_simd_bg.wasm": {
+      "repo": "npm",
+      "from": "wasm/phonon_tts_simd_bg.wasm",
+      "bytes": 5442878,
+      "sha256": "aa9643e4980e3fa1315966caa3defaee90b02c1e1f2c235c10f44a393f1efd90"
+    },
+    "runtime/wav.js": {
+      "repo": "npm",
+      "from": "wav.js",
+      "bytes": 1519,
+      "sha256": "ffe180a940387cf3e5259e68b0a052934b9860034d2f9c82527c986e132d9ce1"
+    },
+    "runtime/worker.js": {
+      "repo": "npm",
+      "from": "worker.js",
+      "bytes": 21044,
+      "sha256": "6662155e1cfb595273ea9c0e4c01008c94f1f3f04cfb86192ba8355ddac654ae"
+    },
+    "LICENSE.txt": {
+      "repo": "npm",
+      "from": "LICENSE-APACHE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "THIRD-PARTY-LICENSES.md": {
+      "repo": "npm",
+      "from": "THIRD_PARTY_LICENSES.md",
+      "bytes": 223727,
+      "sha256": "3be96f9b86c23a5266a34dec9f09947848dc087cca1c381193b5713de9420f56"
+    }
+  }
+}

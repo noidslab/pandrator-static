@@ -1,0 +1,363 @@
+{
+  "description": "Isolated ORT 1.30.0 FP32 LSTM shader experiment in native Windows Firefox. User background GPU activity permitted. No production integration. Numerical and waveform metrics do not establish subjective audio quality.",
+  "runtime": "onnxruntime-web 1.30.0",
+  "modelSha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb",
+  "originalShaderSha256": "c567736753d2a110daec41f323fd29249f5135cd5ac055197d20544e4be2d1ec",
+  "inputFixture": "fixtures/kokoro-profile-input.json",
+  "throughput": {
+    "at": "2026-09-29T00:40:34.051Z",
+    "concurrentUserGpuWork": true,
+    "results": {
+      "done": true,
+      "micro": [
+        {
+          "inputSize": 512,
+          "hiddenSize": 128,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.7120113372802734e-6, 2.7120113372802734e-6],
+          "maxErrorVsOriginal": 2.60770320892334e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.28992
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.006592
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.006528
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.280512
+            }
+          ]
+        },
+        {
+          "inputSize": 512,
+          "hiddenSize": 256,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.4512410163879395e-6, 2.436339855194092e-6],
+          "maxErrorVsOriginal": 5.364418029785156e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.512576
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.007616
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.02208
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.564352
+            }
+          ]
+        },
+        {
+          "inputSize": 256,
+          "hiddenSize": 512,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.9206275939941406e-6, 2.8908252716064453e-6],
+          "maxErrorVsOriginal": 3.3527612686157227e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.585472
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.018304
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.01824
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.55136
+            }
+          ]
+        },
+        {
+          "inputSize": 37,
+          "hiddenSize": 33,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [9.685754776000977e-7, 9.685754776000977e-7],
+          "maxErrorVsOriginal": 6.05359673500061e-8,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.014336
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.0032
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.0032
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.014272
+            }
+          ]
+        }
+      ],
+      "loadMs": 5291.9400000000005,
+      "runs": [
+        {
+          "variant": "original",
+          "warmup": true,
+          "elapsedMs": 9801.5,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "variant": "parallel",
+          "warmup": true,
+          "elapsedMs": 1414.7200000000012,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6396265029907227,
+          "rms": 0.07390530072129489
+        },
+        {
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 2656.4400000000023,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "variant": "parallel",
+          "warmup": false,
+          "elapsedMs": 1345.3399999999965,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6396265029907227,
+          "rms": 0.07390530072129489
+        },
+        {
+          "variant": "parallel",
+          "warmup": false,
+          "elapsedMs": 1341.3199999999997,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6396265029907227,
+          "rms": 0.07390530072129489
+        },
+        {
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 2648.4000000000015,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        }
+      ],
+      "experiment": {
+        "enabled": false,
+        "replacedShaders": 1,
+        "candidateDispatches": 6162
+      }
+    },
+    "browser": "firefox/156.0.1",
+    "ok": true
+  },
+  "audioValidation": {
+    "at": "2026-09-29T00:42:38.937Z",
+    "concurrentUserGpuWork": true,
+    "results": {
+      "done": true,
+      "micro": [
+        {
+          "inputSize": 512,
+          "hiddenSize": 128,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.7120113372802734e-6, 2.7120113372802734e-6],
+          "maxErrorVsOriginal": 2.60770320892334e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.268672
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.006528
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.006464
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.350528
+            }
+          ]
+        },
+        {
+          "inputSize": 512,
+          "hiddenSize": 256,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.4512410163879395e-6, 2.436339855194092e-6],
+          "maxErrorVsOriginal": 5.364418029785156e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.6592
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.007616
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.008128
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.613568
+            }
+          ]
+        },
+        {
+          "inputSize": 256,
+          "hiddenSize": 512,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.9206275939941406e-6, 2.8908252716064453e-6],
+          "maxErrorVsOriginal": 3.3527612686157227e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.652416
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.031488
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.018112
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.638528
+            }
+          ]
+        },
+        {
+          "inputSize": 37,
+          "hiddenSize": 33,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [9.685754776000977e-7, 9.685754776000977e-7],
+          "maxErrorVsOriginal": 6.05359673500061e-8,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.015104
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.003392
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.003328
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.014976
+            }
+          ]
+        }
+      ],
+      "loadMs": 5139.08,
+      "runs": [
+        {
+          "variant": "original",
+          "warmup": true,
+          "elapsedMs": 9901.36,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        },
+        {
+          "variant": "parallel",
+          "warmup": true,
+          "elapsedMs": 1170,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6396265029907227,
+          "rms": 0.07390530072129489
+        },
+        {
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 2478.8600000000006,
+          "samples": 202200,
+          "audioSeconds": 8.425,
+          "peak": 0.6101781129837036,
+          "rms": 0.07390030586459712
+        }
+      ],
+      "comparisons": {
+        "parallel": {
+          "correlation": 0.9986180878059634,
+          "normalizedRmse": 0.052573907603154224,
+          "maxAbs": 0.12942016869783401
+        },
+        "originalRepeat": {
+          "correlation": 1,
+          "normalizedRmse": 0,
+          "maxAbs": 0
+        }
+      },
+      "experiment": {
+        "enabled": false,
+        "replacedShaders": 1,
+        "candidateDispatches": 2054
+      },
+      "audioFiles": {
+        "original": "bench-results/lstm-original.wav",
+        "parallel": "bench-results/lstm-parallel.wav"
+      }
+    },
+    "browser": "firefox/156.0.1",
+    "ok": true
+  },
+  "summary": {
+    "originalMeanMs": 2652.420000000002,
+    "parallelMeanMs": 1343.329999999998,
+    "throughputRatio": 1.9745111030052225,
+    "timeReductionPercent": 49.35455169241685,
+    "originalRealtimeMultiple": 3.17634462113843,
+    "parallelRealtimeMultiple": 6.271727721408747
+  },
+  "spectralComparison": {
+    "method": "1024-sample Hann window, 256-sample hop, magnitude FFT; computed on saved 16-bit WAVs",
+    "magnitudeSpectralRelativeL2": 0.025360338919385453,
+    "rmsRelativeDifference": 6.753617857706774e-5
+  }
+}

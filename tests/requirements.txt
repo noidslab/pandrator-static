@@ -1,0 +1,2 @@
+# Independent MP3 decoding in integration tests (includes libsndfile wheels).
+soundfile==0.13.1

@@ -1,0 +1,39 @@
+{
+  "at": "2026-09-29T01:34:24.488Z",
+  "ok": true,
+  "mode": "preview-to-generation",
+  "browser": "firefox/156.0.1",
+  "workers": 1,
+  "requests": [
+    {
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 5965,
+      "synthesisMs": 8886,
+      "inputTokens": 44,
+      "maxAbsSample": 0.540702760219574,
+      "samples": 73800
+    },
+    {
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 0,
+      "synthesisMs": 422,
+      "inputTokens": 44,
+      "maxAbsSample": 0.540702760219574,
+      "samples": 73800
+    }
+  ],
+  "maxActive": 1,
+  "throughput": "6.7\u00d7 real time \u00b7\n          3s of audio saved this run",
+  "optimizations": [
+    {
+      "lstmShaders": 1,
+      "convShaders": 1,
+      "lstmDispatches": 686,
+      "readbackSubmits": 5
+    }
+  ]
+}

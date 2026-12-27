@@ -1,0 +1,212 @@
+{
+  "scope": "Four short passages per cold session. Not a sustained warm throughput comparison. Background GPU use uncontrolled.",
+  "runs": [
+    {
+      "at": "2026-09-29T02:00:01.178Z",
+      "ok": true,
+      "requestedWorkers": 1,
+      "mode": "parallel-generation",
+      "browser": "firefox/156.0.1",
+      "workers": 1,
+      "requests": [
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 6420,
+          "synthesisMs": 9194,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 0,
+          "synthesisMs": 422,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 0,
+          "synthesisMs": 361,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 0,
+          "synthesisMs": 369,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        }
+      ],
+      "maxActive": 1,
+      "throughput": "0.7\u00d7real time",
+      "generationWallMs": 17165,
+      "optimizations": [
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 6
+        }
+      ]
+    },
+    {
+      "at": "2026-09-29T02:00:42.763Z",
+      "ok": true,
+      "requestedWorkers": 2,
+      "mode": "parallel-generation",
+      "browser": "firefox/156.0.1",
+      "workers": 2,
+      "requests": [
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 7806,
+          "synthesisMs": 16879,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 7908,
+          "synthesisMs": 16774,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 0,
+          "synthesisMs": 622,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 0,
+          "synthesisMs": 649,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        }
+      ],
+      "maxActive": 2,
+      "throughput": "0.5\u00d7real time",
+      "generationWallMs": 25694,
+      "optimizations": [
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 20
+        },
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 21
+        }
+      ]
+    },
+    {
+      "at": "2026-09-29T02:01:41.507Z",
+      "ok": true,
+      "requestedWorkers": 4,
+      "mode": "parallel-generation",
+      "browser": "firefox/156.0.1",
+      "workers": 4,
+      "requests": [
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 12017,
+          "synthesisMs": 30091,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 11913,
+          "synthesisMs": 30185,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 12418,
+          "synthesisMs": 29676,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        },
+        {
+          "sampleRate": 24000,
+          "backend": "webgpu",
+          "voice": "af_heart",
+          "engineLoadMs": 12435,
+          "synthesisMs": 29668,
+          "inputTokens": 44,
+          "maxAbsSample": 0.540702760219574,
+          "samples": 73800
+        }
+      ],
+      "maxActive": 4,
+      "throughput": "0.3\u00d7real time",
+      "generationWallMs": 42646,
+      "optimizations": [
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 274
+        },
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 276
+        },
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 47
+        },
+        {
+          "lstmShaders": 1,
+          "convShaders": 1,
+          "lstmDispatches": 686,
+          "readbackSubmits": 59
+        }
+      ]
+    }
+  ]
+}

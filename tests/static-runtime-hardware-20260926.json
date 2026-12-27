@@ -1,0 +1,60 @@
+{
+  "date": "2026-09-26",
+  "browser": "Microsoft Edge 154.0.4258.37 (Windows headless)",
+  "adapter": {
+    "hardware": "RTX 3070 (WSL host / native Windows browser)",
+    "vendor": "nvidia",
+    "architecture": "ampere",
+    "isFallbackAdapter": false
+  },
+  "command": "TTS_CDP_ENDPOINT=http://127.0.0.1:9231 node scripts/run-webgpu.mjs (Windows Node)",
+  "sha256": {
+    "src/lib/tts/local-kokoro.ts": "d6f896d68b272ccb484942f87cd4e8eac1db4319d3dd03d4fb15243b9f1ea825",
+    "src/workers/tts.worker.ts": "fdb76a648abf35170260f6b939f3fd689fb893062d98e893f329e890effa4ef6",
+    "src/lib/tts/tts.ts": "0c2c6be94836cb73fdd979a2729bc59eaf38ea352ac114d3ad82c68d159a3b6f",
+    "vite.config.ts": "244fa2c3b5acbb2ea1eda900651786ef78a33b19db650010fa2fe057575ad150",
+    "package-lock.json": "15f66af96f5e3452f9d14b75a468a37507ef165fb2a4274721424b6cb24d0f9c",
+    "dist/assets/tts.worker-DZcqpsMi.js": "27337a8d8611a5351db10f9fe77faa203851b35ba12f5d3bbf9d142842290f4d",
+    "dist/assets/local-kokoro-CW2vetqV.js": "0d129e02ac9ebb6c46081053c3044e76812c62e6de11db04c70b7f5ec4793f00"
+  },
+  "webgpu": {
+    "sampleRate": 24000,
+    "voice": "af_heart",
+    "durationSeconds": 5.725,
+    "engineLoadMs": 4211,
+    "synthesisMs": 3865,
+    "peak": 0.5505102276802063,
+    "rms": 0.07055572387014523,
+    "devices": 1,
+    "dispatches": 2088,
+    "submissions": 650,
+    "errors": [],
+    "deviceLosses": []
+  },
+  "wasm": {
+    "sampleRate": 24000,
+    "voice": "af_heart",
+    "durationSeconds": 5.7,
+    "engineLoadMs": 2036,
+    "synthesisMs": 6206,
+    "peak": 0.4967248737812042,
+    "rms": 0.06972814856480647,
+    "devices": 0,
+    "dispatches": 0,
+    "submissions": 0
+  },
+  "failedGpuSessionRecovery": {
+    "backend": "wasm",
+    "durationSeconds": 6.275,
+    "engineLoadMs": 2005,
+    "synthesisMs": 6834,
+    "peak": 0.545806884765625,
+    "rms": 0.06911837474185996,
+    "subsequentPreviewStaysWasm": true
+  },
+  "limits": [
+    "Synthesis quality not established by amplitude/duration checks alone.",
+    "Timings depend on host workload.",
+    "ONNX reports some shape operations run on CPU even for the WebGPU provider."
+  ]
+}

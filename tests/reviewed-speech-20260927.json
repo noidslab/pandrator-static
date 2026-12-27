@@ -1,0 +1,58 @@
+{
+  "date": "2026-09-27",
+  "hardware": "Windows Firefox 156.0.1 / RTX 3070",
+  "results": [
+    {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:156.0) Gecko/20100101 Firefox/156.0",
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 5209,
+      "synthesisMs": 11208,
+      "maxAbsSample": 0.6076414585113525,
+      "audit": {
+        "dispatches": 2654,
+        "submissions": 686,
+        "errors": []
+      },
+      "sampleCount": 52800
+    },
+    {
+      "reviewedText": "Hello my friend. Welcome to the garden.",
+      "speed": 1.5,
+      "diagnostics": "backend webgpu \u00b7 24000 Hz \u00b7 audio 1.90 s \u00b7 engine 6457 ms \u00b7 synthesis 10733 ms \u00b7 peak 0.571"
+    }
+  ],
+  "fullGeneration": "passed on WebGPU, no CPU retry",
+  "independentRecognition": {
+    "model": "Whisper tiny.en, CPU int8, isolated test environment",
+    "text": "Hello, my friend. Welcome to the garden.",
+    "note": "Automated intelligibility check, not human listening qualification."
+  },
+  "checks": {
+    "unit": 133,
+    "pythonWasmParity": 20,
+    "integration": 90,
+    "integrationSkipped": 1,
+    "chromiumImports": 16,
+    "chromiumReviewedSpeechAndPreview": 3,
+    "types": "passed",
+    "lint": "passed",
+    "productionBuild": "passed"
+  },
+  "sha256": {
+    "src/lib/components/SpeechPreview.svelte": "af4a351646496a457ea1789b3e87ccb35ceed808c021f6b8aeed93f323776de5",
+    "src/lib/components/steps/ImportStep.svelte": "4cee9bd6354199a97ee53ff8da4e684f6bb42d8d2f1996797257318ef4157c9b",
+    "src/lib/components/steps/ReviewStep.svelte": "6c5ab09fe6cc1c31de7b0cbd6100535ca16a44ec538df675466e205aad09aa6b",
+    "src/lib/components/steps/GenerateStep.svelte": "6e853914b4b8afc465136b06c95f735f2c950713f36b8d85b68630a3e4819c3d",
+    "src/lib/tts/settings.ts": "f902c7255eb10dfd8085eeb0b9a5e59a99e524aa89ee4f35f4f83668b21368a4",
+    "src/lib/tts/tts.ts": "3a459487ebf6e41a97a145f185e844cec6819e1ab81acaf082859123227c5d8c",
+    "src/lib/tts/protocol.ts": "9829bbccd5d01759763060d693527948a23ee4c6c26cf1adc6d3df7ec00e99d3",
+    "src/workers/tts.worker.ts": "12059baaf518cea6effd5245966fd8f0826eddf32b9eafbe418e4a057e2efdb7",
+    "src/lib/jobs/engine.ts": "2d71cc1ac7bd0fd980238ccebbc516942d7cbe7a513bc3a1f96c0d1e7abaf9ef",
+    "src/lib/jobs/manifest.ts": "a60030281446187cc1a3ea3c78102830f8ecb48d071164e058fcba9749b83d55",
+    "scripts/run-firefox.mjs": "e1936e17de58c888b6a4c9bb282228020663d39a3fc6a5dfbc9ba088048651cb",
+    "package-lock.json": "85e375e3048694f76a31042b7f6a80333196bac21602f493e5b09d4f77dd1d32",
+    "dist/assets/tts.worker-CYmIsvPD.js": "913b308aea08381c983e51aaee76d2267af0b49600fee7809799a2353f0547c1"
+  }
+}

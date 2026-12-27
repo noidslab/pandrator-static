@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "runtime": "1.24.1",
+  "platform": "WSL Linux CUDA",
+  "precision": "FP32, TF32 disabled",
+  "concurrentUserGpuWork": true,
+  "profilingEnabled": true,
+  "preprocessingExcluded": true,
+  "text": "The rain had stopped by morning. A narrow path led through the garden. The birds were already singing, and the windows shone in the sun.",
+  "tokens": 138,
+  "loadMs": 1640.6412979995366,
+  "providers": {
+    "CUDAExecutionProvider": 5850,
+    "CPUExecutionProvider": 1143
+  },
+  "weightsSha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb",
+  "results": [
+    {
+      "warmup": true,
+      "inferenceMs": 964.5527989996481,
+      "samples": 202200,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 8.734617751083913,
+      "peak": 0.6094909310340881,
+      "rms": 0.07387163490056992
+    },
+    {
+      "warmup": false,
+      "inferenceMs": 442.3825999983819,
+      "samples": 202200,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 19.04460075968362,
+      "peak": 0.6119256615638733,
+      "rms": 0.0738823339343071
+    },
+    {
+      "warmup": false,
+      "inferenceMs": 453.6184000025969,
+      "samples": 202200,
+      "audioSeconds": 8.425,
+      "realtimeFactor": 18.572879759621234,
+      "peak": 0.6123713254928589,
+      "rms": 0.07388250529766083
+    }
+  ]
+}

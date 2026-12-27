@@ -1,0 +1,135 @@
+{
+  "date": "2026-09-27",
+  "runtime": "onnxruntime-web 1.30.0 native WebGPU / Asyncify",
+  "hardware": "RTX 3070, Windows Firefox 156.0.1",
+  "text": "eyo whats up buddy bopy.",
+  "sha256": {
+    "package.json": "3db4f50e146a3a2575f068b6550057f90cb717d921636d465b8c0a97cd7a524f",
+    "package-lock.json": "85e375e3048694f76a31042b7f6a80333196bac21602f493e5b09d4f77dd1d32",
+    "vite.config.ts": "8e29584bb86d3172d85434a6c211957c8fc6b352e810fab7472169a0b509274a",
+    "scripts/stage-tts-assets.mjs": "b57afa7dfb2d673ed62369c4844e5886547a9eccd234934c432a198549f0f58d",
+    "scripts/run-firefox.mjs": "0d80e36b973ecc94ae6e217116bf5d293a6f73764407a3bccdc6fa6c97d3add7",
+    "src/lib/assets/model-manifest.ts": "bedcc650b1104728e213421ec4796417ac92af7850728c7f89757caf13702cbc",
+    "src/lib/tts/pcm.ts": "6e3fc8aa52bf35e69ed02f00eda15cdca84e62764e3bf2f433c587ecd064f36c",
+    "dist/assets/tts.worker-CoqMLxg9.js": "bb9b3a5ac75cab9bf0cb8865136318c33220adedda3c966379914960471d26c8",
+    "dist/assets/local-kokoro-C80SHSWj.js": "06479f23ce09b643c04994d8dfb20bc2104343124f3063974e5cbf64e9a88a7b"
+  },
+  "results": [
+    {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:156.0) Gecko/20100101 Firefox/156.0",
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 4817,
+      "synthesisMs": 11003,
+      "maxAbsSample": 0.6076414585113525,
+      "audit": {
+        "dispatches": 2654,
+        "submissions": 686,
+        "errors": []
+      },
+      "sampleCount": 52800
+    }
+  ],
+  "typedTextGeneration": "passed, webgpu/fp32, no CPU retry",
+  "independentRecognition": "Whisper tiny.en recovered words with spelling differences",
+  "limits": [
+    "Human listening gates unchanged.",
+    "This is one Firefox/GPU configuration.",
+    "Some ONNX shape operations execute on CPU."
+  ],
+  "edgeRegression": [
+    {
+      "browser": "154.0.4258.37",
+      "worker": "./assets/tts.worker-CoqMLxg9.js",
+      "isolated": true,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0"
+    },
+    {
+      "requested": "webgpu",
+      "sampleRate": 24000,
+      "backend": "webgpu",
+      "voice": "af_heart",
+      "engineLoadMs": 6041,
+      "synthesisMs": 4689,
+      "maxAbsSample": 0.554429292678833,
+      "duration": 5.725,
+      "peak": 0.554429292678833,
+      "rms": 0.07048154724121833,
+      "finite": true,
+      "audit": {
+        "adapters": [
+          {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": "",
+            "isFallbackAdapter": false
+          },
+          {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": "",
+            "isFallbackAdapter": false
+          },
+          {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": "",
+            "isFallbackAdapter": false
+          }
+        ],
+        "devices": 1,
+        "dispatches": 3526,
+        "submissions": 741,
+        "errors": [],
+        "deviceLosses": []
+      }
+    },
+    {
+      "requested": "wasm",
+      "sampleRate": 24000,
+      "backend": "wasm",
+      "voice": "af_heart",
+      "engineLoadMs": 3022,
+      "synthesisMs": 8163,
+      "maxAbsSample": 0.5255302786827087,
+      "duration": 5.7,
+      "peak": 0.5255302786827087,
+      "rms": 0.06870631033451981,
+      "finite": true,
+      "audit": {
+        "adapters": [],
+        "devices": 0,
+        "dispatches": 0,
+        "submissions": 0,
+        "errors": [],
+        "deviceLosses": []
+      }
+    },
+    {
+      "case": "failed-webgpu-session-recovery",
+      "backend": "wasm",
+      "sampleRate": 24000,
+      "engineLoadMs": 2494,
+      "synthesisMs": 8135,
+      "peak": 0.551,
+      "wav": {
+        "channels": 1,
+        "sampleRate": 24000,
+        "durationSeconds": 6.3,
+        "peak": 0.551055908203125,
+        "rms": 0.06921065930225379
+      }
+    }
+  ],
+  "cpuWarmRegression": {
+    "coldModelRequests": 19,
+    "warmModelRequests": 0,
+    "coldInitMs": 2492,
+    "warmInitMs": 0,
+    "durationSeconds": 26.4
+  }
+}

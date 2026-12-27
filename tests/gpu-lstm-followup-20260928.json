@@ -1,0 +1,5191 @@
+{
+  "description": "Short follow-up experiments, background GPU work allowed. Timings are observations, not idle-machine guarantees. No production optimization enabled. GPU-pass elapsed time and readback waits overlap and must not be added together.",
+  "validation": {
+    "at": "2026-09-29T00:50:28.026Z",
+    "concurrentUserGpuWork": true,
+    "results": {
+      "done": true,
+      "micro": [
+        {
+          "inputSize": 512,
+          "hiddenSize": 128,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.7120113372802734e-6, 2.7120113372802734e-6],
+          "maxErrorVsOriginal": 2.60770320892334e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.259904
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.006464
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.0064
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.293824
+            }
+          ]
+        },
+        {
+          "inputSize": 512,
+          "hiddenSize": 256,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.4512410163879395e-6, 2.436339855194092e-6],
+          "maxErrorVsOriginal": 5.364418029785156e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.558464
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.007552
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.007488
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.548864
+            }
+          ]
+        },
+        {
+          "inputSize": 256,
+          "hiddenSize": 512,
+          "direction": 0,
+          "timestep": 2,
+          "maxErrorVsCpu": [2.9206275939941406e-6, 2.8908252716064453e-6],
+          "maxErrorVsOriginal": 3.3527612686157227e-7,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.540928
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.051776
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.018176
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.568128
+            }
+          ]
+        },
+        {
+          "inputSize": 37,
+          "hiddenSize": 33,
+          "direction": 1,
+          "timestep": 2,
+          "maxErrorVsCpu": [9.685754776000977e-7, 9.685754776000977e-7],
+          "maxErrorVsOriginal": 6.05359673500061e-8,
+          "timing": [
+            {
+              "variant": "original",
+              "cellMs": 0.0144
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.0032
+            },
+            {
+              "variant": "parallel",
+              "cellMs": 0.003264
+            },
+            {
+              "variant": "original",
+              "cellMs": 0.014336
+            }
+          ]
+        }
+      ],
+      "loadMs": 5447.360000000001,
+      "runs": [
+        {
+          "name": "short",
+          "variant": "original",
+          "warmup": true,
+          "elapsedMs": 10041.62,
+          "samples": 48000,
+          "audioSeconds": 2,
+          "peak": 0.5510075688362122,
+          "rms": 0.06867094088724748
+        },
+        {
+          "name": "short",
+          "variant": "parallel",
+          "warmup": true,
+          "elapsedMs": 748.3199999999997,
+          "samples": 48000,
+          "audioSeconds": 2,
+          "peak": 0.5547672510147095,
+          "rms": 0.06870445342609487
+        },
+        {
+          "name": "short",
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 876.9399999999987,
+          "samples": 48000,
+          "audioSeconds": 2,
+          "peak": 0.5510075688362122,
+          "rms": 0.06867094088724748
+        },
+        {
+          "name": "short",
+          "variant": "parallel",
+          "warmup": false,
+          "elapsedMs": 746.2999999999993,
+          "samples": 48000,
+          "audioSeconds": 2,
+          "peak": 0.5547672510147095,
+          "rms": 0.06870445342609487
+        },
+        {
+          "name": "male",
+          "variant": "original",
+          "warmup": true,
+          "elapsedMs": 2579.4399999999987,
+          "samples": 124800,
+          "audioSeconds": 5.2,
+          "peak": 0.5235275626182556,
+          "rms": 0.061217698702832585
+        },
+        {
+          "name": "male",
+          "variant": "parallel",
+          "warmup": true,
+          "elapsedMs": 956.1000000000022,
+          "samples": 124800,
+          "audioSeconds": 5.2,
+          "peak": 0.5241355299949646,
+          "rms": 0.06123186083530892
+        },
+        {
+          "name": "male",
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 1580.8600000000006,
+          "samples": 124800,
+          "audioSeconds": 5.2,
+          "peak": 0.5235275626182556,
+          "rms": 0.061217698702832585
+        },
+        {
+          "name": "male",
+          "variant": "parallel",
+          "warmup": false,
+          "elapsedMs": 1072.3199999999997,
+          "samples": 124800,
+          "audioSeconds": 5.2,
+          "peak": 0.5241355299949646,
+          "rms": 0.06123186083530892
+        },
+        {
+          "name": "paragraph",
+          "variant": "original",
+          "warmup": true,
+          "elapsedMs": 4689.799999999999,
+          "samples": 366000,
+          "audioSeconds": 15.25,
+          "peak": 0.8370434045791626,
+          "rms": 0.07732838584464169
+        },
+        {
+          "name": "paragraph",
+          "variant": "parallel",
+          "warmup": true,
+          "elapsedMs": 1990.8400000000001,
+          "samples": 366000,
+          "audioSeconds": 15.25,
+          "peak": 0.8326733708381653,
+          "rms": 0.07731537332834701
+        },
+        {
+          "name": "paragraph",
+          "variant": "original",
+          "warmup": false,
+          "elapsedMs": 4469.840000000004,
+          "samples": 366000,
+          "audioSeconds": 15.25,
+          "peak": 0.8370434045791626,
+          "rms": 0.07732838584464169
+        },
+        {
+          "name": "paragraph",
+          "variant": "parallel",
+          "warmup": false,
+          "elapsedMs": 1936.6400000000067,
+          "samples": 366000,
+          "audioSeconds": 15.25,
+          "peak": 0.8326733708381653,
+          "rms": 0.07731537332834701
+        }
+      ],
+      "cases": [
+        {
+          "name": "short",
+          "text": "Hey, what is up, buddy?",
+          "voice": "af_heart",
+          "tokens": 27,
+          "runs": [
+            {
+              "name": "short",
+              "variant": "original",
+              "warmup": true,
+              "elapsedMs": 10041.62,
+              "samples": 48000,
+              "audioSeconds": 2,
+              "peak": 0.5510075688362122,
+              "rms": 0.06867094088724748
+            },
+            {
+              "name": "short",
+              "variant": "parallel",
+              "warmup": true,
+              "elapsedMs": 748.3199999999997,
+              "samples": 48000,
+              "audioSeconds": 2,
+              "peak": 0.5547672510147095,
+              "rms": 0.06870445342609487
+            },
+            {
+              "name": "short",
+              "variant": "original",
+              "warmup": false,
+              "elapsedMs": 876.9399999999987,
+              "samples": 48000,
+              "audioSeconds": 2,
+              "peak": 0.5510075688362122,
+              "rms": 0.06867094088724748
+            },
+            {
+              "name": "short",
+              "variant": "parallel",
+              "warmup": false,
+              "elapsedMs": 746.2999999999993,
+              "samples": 48000,
+              "audioSeconds": 2,
+              "peak": 0.5547672510147095,
+              "rms": 0.06870445342609487
+            }
+          ],
+          "sameLength": true,
+          "comparison": {
+            "correlation": 0.9989393206012928,
+            "normalizedRmse": 0.04607203289379741,
+            "maxAbs": 0.04212319850921631
+          },
+          "driftScreenPassed": true,
+          "throughputRatio": 1.1750502478895881,
+          "timeReductionPercent": 14.8972563687367
+        },
+        {
+          "name": "male",
+          "text": "At seven thirty, Michael opened the door. \"Is anyone here?\" he asked.",
+          "voice": "am_michael",
+          "tokens": 76,
+          "runs": [
+            {
+              "name": "male",
+              "variant": "original",
+              "warmup": true,
+              "elapsedMs": 2579.4399999999987,
+              "samples": 124800,
+              "audioSeconds": 5.2,
+              "peak": 0.5235275626182556,
+              "rms": 0.061217698702832585
+            },
+            {
+              "name": "male",
+              "variant": "parallel",
+              "warmup": true,
+              "elapsedMs": 956.1000000000022,
+              "samples": 124800,
+              "audioSeconds": 5.2,
+              "peak": 0.5241355299949646,
+              "rms": 0.06123186083530892
+            },
+            {
+              "name": "male",
+              "variant": "original",
+              "warmup": false,
+              "elapsedMs": 1580.8600000000006,
+              "samples": 124800,
+              "audioSeconds": 5.2,
+              "peak": 0.5235275626182556,
+              "rms": 0.061217698702832585
+            },
+            {
+              "name": "male",
+              "variant": "parallel",
+              "warmup": false,
+              "elapsedMs": 1072.3199999999997,
+              "samples": 124800,
+              "audioSeconds": 5.2,
+              "peak": 0.5241355299949646,
+              "rms": 0.06123186083530892
+            }
+          ],
+          "sameLength": true,
+          "comparison": {
+            "correlation": 0.9984370749371427,
+            "normalizedRmse": 0.05591624790477492,
+            "maxAbs": 0.08472809009253979
+          },
+          "driftScreenPassed": true,
+          "throughputRatio": 1.4742427633542237,
+          "timeReductionPercent": 32.16856647647487
+        },
+        {
+          "name": "paragraph",
+          "text": "By the time the last train arrived, the station was almost empty. Eleanor folded her newspaper, picked up the little blue suitcase, and walked toward the platform. Somewhere beyond the lights, a dog barked twice. Then everything was quiet again.",
+          "voice": "af_heart",
+          "tokens": 263,
+          "runs": [
+            {
+              "name": "paragraph",
+              "variant": "original",
+              "warmup": true,
+              "elapsedMs": 4689.799999999999,
+              "samples": 366000,
+              "audioSeconds": 15.25,
+              "peak": 0.8370434045791626,
+              "rms": 0.07732838584464169
+            },
+            {
+              "name": "paragraph",
+              "variant": "parallel",
+              "warmup": true,
+              "elapsedMs": 1990.8400000000001,
+              "samples": 366000,
+              "audioSeconds": 15.25,
+              "peak": 0.8326733708381653,
+              "rms": 0.07731537332834701
+            },
+            {
+              "name": "paragraph",
+              "variant": "original",
+              "warmup": false,
+              "elapsedMs": 4469.840000000004,
+              "samples": 366000,
+              "audioSeconds": 15.25,
+              "peak": 0.8370434045791626,
+              "rms": 0.07732838584464169
+            },
+            {
+              "name": "paragraph",
+              "variant": "parallel",
+              "warmup": false,
+              "elapsedMs": 1936.6400000000067,
+              "samples": 366000,
+              "audioSeconds": 15.25,
+              "peak": 0.8326733708381653,
+              "rms": 0.07731537332834701
+            }
+          ],
+          "sameLength": true,
+          "comparison": {
+            "correlation": 0.9993026500904847,
+            "normalizedRmse": 0.03734291688039708,
+            "maxAbs": 0.09924685675650835
+          },
+          "driftScreenPassed": true,
+          "throughputRatio": 2.3080386649041578,
+          "timeReductionPercent": 56.67316950942305
+        }
+      ],
+      "experiment": {
+        "enabled": true,
+        "replacedShaders": 1,
+        "candidateDispatches": 10912
+      },
+      "driftScreenPassed": true
+    },
+    "browser": "firefox/156.0.1",
+    "ok": true
+  },
+  "profiles": [
+    {
+      "at": "2026-09-29T00:51:30.302Z",
+      "concurrentUserGpuWork": true,
+      "results": {
+        "done": true,
+        "loadMs": 5601,
+        "adapterFacts": {
+          "info": {
+            "vendor": "",
+            "architecture": "",
+            "device": "",
+            "description": ""
+          },
+          "features": [
+            "depth-clip-control",
+            "depth32float-stencil8",
+            "texture-compression-bc",
+            "texture-compression-bc-sliced-3d",
+            "timestamp-query",
+            "indirect-first-instance",
+            "shader-f16",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "float32-filterable",
+            "dual-source-blending",
+            "core-features-and-limits"
+          ]
+        },
+        "deviceFacts": {
+          "features": ["timestamp-query", "shader-f16", "core-features-and-limits"],
+          "requested": {
+            "requiredFeatures": ["timestamp-query", "shader-f16"],
+            "requiredLimits": {
+              "maxBindGroups": 8,
+              "maxStorageBuffersPerShaderStage": 64,
+              "maxStorageBufferBindingSize": 2147483644,
+              "maxBufferSize": 2147483644,
+              "maxComputeWorkgroupStorageSize": 32768,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024,
+              "maxComputeWorkgroupSizeY": 1024,
+              "maxComputeWorkgroupSizeZ": 64,
+              "maxComputeWorkgroupsPerDimension": 65535
+            }
+          }
+        },
+        "threads": 4,
+        "crossOriginIsolated": true,
+        "runs": [
+          {
+            "warmup": true,
+            "start": 5993.88,
+            "api": {
+              "createBuffer": {
+                "count": 200,
+                "hostMs": 2.7999999999974534
+              },
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.42000000000189175
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.040000000000873115
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.22000000000025466
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.4400000000141517
+              },
+              "createShaderModule": {
+                "count": 109,
+                "hostMs": 1.0599999999958527
+              },
+              "createComputePipelineAsync": {
+                "count": 109,
+                "hostMs": 0.31999999999970896
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 3.3800000000137516
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 11.43999999996413
+              },
+              "beginComputePass": {
+                "count": 1616,
+                "hostMs": 4.69999999999709
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.8200000000051659
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.2399999999915963
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.8000000000001819
+              },
+              "end": {
+                "count": 1616,
+                "hostMs": 0.2600000000002183
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.08000000000174623
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 10741.14,
+                "end": 10744.18,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 10799.18,
+                "end": 10845.36,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 14499.14,
+                "end": 14572.44,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 15573.34,
+                "end": 15606.56,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 15730.58,
+                "end": 15811.24,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 9818.579999999998,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 236.40000000000146,
+            "apiHostMs": 31.019999999984066,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 351.041536
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 27.617279999999997
+              },
+              "MatMul": {
+                "passes": 51,
+                "milliseconds": 25.697279999999996
+              },
+              "Transpose": {
+                "passes": 250,
+                "milliseconds": 18.076672000000006
+              },
+              "Add": {
+                "passes": 257,
+                "milliseconds": 15.898624000000009
+              },
+              "ReduceMean": {
+                "passes": 94,
+                "milliseconds": 14.820352000000007
+              },
+              "Mul": {
+                "passes": 185,
+                "milliseconds": 10.465279999999995
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 10.360832
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 10.131456
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 8.711168
+              },
+              "ConvTranspose2D+Pad+Transpose": {
+                "passes": 1,
+                "milliseconds": 7.3728
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 7.3041920000000005
+              },
+              "ConvTranspose2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 6.78912
+              },
+              "MatMul+Transpose": {
+                "passes": 5,
+                "milliseconds": 5.856256
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 5.388287999999998
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 5.297152
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 5.202944000000001
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 5.175296
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 4.586496000000001
+              },
+              "Sub": {
+                "passes": 44,
+                "milliseconds": 4.440063999999999
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 3.953664
+              },
+              "Sin": {
+                "passes": 44,
+                "milliseconds": 3.2511999999999994
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.69824
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 2.39616
+              },
+              "MatMul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.2016
+              },
+              "ReduceMean+Transpose": {
+                "passes": 17,
+                "milliseconds": 0.968704
+              },
+              "Mul+Sin": {
+                "passes": 7,
+                "milliseconds": 0.9431039999999999
+              },
+              "Add+Gemm+Slice": {
+                "passes": 7,
+                "milliseconds": 0.929792
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.8058879999999999
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.606208
+              },
+              "Div": {
+                "passes": 19,
+                "milliseconds": 0.59152
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.382976
+              },
+              "LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.321536
+              },
+              "MatMul+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.295936
+              },
+              "LeakyRelu": {
+                "passes": 24,
+                "milliseconds": 0.289792
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 6,
+                "milliseconds": 0.257024
+              },
+              "Add+LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.244736
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.241664
+              },
+              "Add+Div+MatMul+Sqrt+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.236544
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.20275199999999993
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.192512
+              },
+              "Div+Floor+Mul+Sub": {
+                "passes": 1,
+                "milliseconds": 0.167936
+              },
+              "LayerNorm": {
+                "passes": 14,
+                "milliseconds": 0.14540799999999998
+              },
+              "Concat": {
+                "passes": 11,
+                "milliseconds": 0.141312
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.121856
+              },
+              "Gemm": {
+                "passes": 3,
+                "milliseconds": 0.120832
+              },
+              "Gemm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.118784
+              },
+              "ConvTranspose2D": {
+                "passes": 3,
+                "milliseconds": 0.114688
+              },
+              "Add+Div+Sqrt": {
+                "passes": 7,
+                "milliseconds": 0.110592
+              },
+              "Add+Div+Gemm+Slice+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.100352
+              },
+              "Gather": {
+                "passes": 7,
+                "milliseconds": 0.08704
+              },
+              "Slice": {
+                "passes": 11,
+                "milliseconds": 0.08191999999999999
+              },
+              "Add+Gemm+Mul+ReduceMean+Slice+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.073728
+              },
+              "Div+Sqrt": {
+                "passes": 5,
+                "milliseconds": 0.064512
+              },
+              "Add+Slice": {
+                "passes": 6,
+                "milliseconds": 0.058367999999999996
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.05632
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.053248000000000004
+              },
+              "ResizeNearest2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.053248
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.050176
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.049152
+              },
+              "ResizeNearest2D": {
+                "passes": 3,
+                "milliseconds": 0.049151999999999994
+              },
+              "ConvTranspose2D+Slice": {
+                "passes": 1,
+                "milliseconds": 0.045056
+              },
+              "Mul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.037888
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.033792
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.032768
+              },
+              "Add+Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.031744
+              },
+              "Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.029696
+              },
+              "Add+Cast+Sub+Where": {
+                "passes": 1,
+                "milliseconds": 0.027648
+              },
+              "Greater+Where": {
+                "passes": 1,
+                "milliseconds": 0.026624
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.025599999999999998
+              },
+              "Add+Div+ReduceMean+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.023552
+              },
+              "And+Cast+Concat+GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.021504
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.021504
+              },
+              "Add+Sub": {
+                "passes": 1,
+                "milliseconds": 0.021504
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.02048
+              },
+              "Add+ReduceMean+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.02048
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.017408
+              },
+              "Where": {
+                "passes": 1,
+                "milliseconds": 0.017408
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.01536
+              },
+              "Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "LeakyRelu+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Pad": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Add+Gather": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Cast": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Div+Gather": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Greater": {
+                "passes": 1,
+                "milliseconds": 0.006144
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              }
+            },
+            "gpuPassTotalMs": 574.728864,
+            "lstmPassMs": 32.820223999999996,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 15914.3,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.3400000000019645
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 2.279999999998836
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.29999999999381544
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.260000000011132
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 3.2000000000098225
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 12.680000000022119
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 3.1200000000008004
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.7600000000074942
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.2399999999961437
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.7999999999919964
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.26000000000385626
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 15944.78,
+                "end": 16120.9,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 16121.34,
+                "end": 16221.88,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 16257.08,
+                "end": 16528.5,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 16748.54,
+                "end": 17113.58,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 17116.52,
+                "end": 17212.7,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 1299.5800000000017,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 1009.2999999999993,
+            "apiHostMs": 28.24000000003798,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 314.534912
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 20.323328
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 19.558399999999992
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 16.874496000000008
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 14.970880000000001
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 13.709312000000004
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 11.832319999999998
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 11.241472
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 10.01472
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 7.292928
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 6.322176
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 5.922815999999999
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 4.936703999999999
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 4.583424
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 4.470784
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.65568
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.5686400000000003
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 3.56864
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 3.5379199999999997
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 3.4713600000000016
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.352128
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 1.737728
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.539072
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 0.772096
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.678912
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.589824
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.5683199999999999
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.38502400000000003
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.31948800000000005
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.257024
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.239616
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.162816
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.15667199999999998
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.15360000000000001
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.142336
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.137216
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.13312
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.12595199999999998
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.12287999999999996
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.120832
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.118784
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0.093184
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0.08601600000000001
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.08192
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 0.080896
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0.060416
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0.059392
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.050176
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0.043008
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.04096
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0.037888
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.032768
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0.031744
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.022528
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.022528
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.017408
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0.017408
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.01536
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.014336
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.009216
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0.009216
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.006144
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              }
+            },
+            "gpuPassTotalMs": 496.18329600000004,
+            "lstmPassMs": 23.127039999999994,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 17315.16,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.2400000000016007
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 2.039999999997235
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.06000000000130967
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.2000000000007276
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.4400000000059663
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 2.8999999999796273
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 11.80000000003929
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 2.1199999999989814
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.7600000000020373
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 0.9999999999890861
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.8999999999905413
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.44000000000960426
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 17351.62,
+                "end": 17520.56,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 17520.98,
+                "end": 17621.5,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 17648.58,
+                "end": 17924.64,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 18147.52,
+                "end": 18587.76,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 18588.88,
+                "end": 18687.86,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 1373.7000000000007,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 1084.739999999998,
+            "apiHostMs": 25.900000000016007,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 322.77094399999993
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 21.351104
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 19.51948799999999
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 19.11705600000001
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 15.866880000000002
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 12.585984000000007
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 12.520447999999991
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 10.846208
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 9.866240000000001
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 7.254016
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 6.743040000000001
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 6.420480000000001
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 5.392383999999998
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 4.770816
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 3.9127039999999997
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 3.853312000000001
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 3.6157440000000007
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 3.5338239999999996
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.4826240000000004
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 3.451904000000001
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.3075200000000007
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.479104
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.5400960000000001
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 1.047552
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 0.770048
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.5642240000000001
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.525312
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.38502400000000003
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.31539199999999995
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.25907199999999997
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.247808
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.19865599999999994
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.16383999999999999
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.15769599999999998
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.154624
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.14336000000000002
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.13209600000000002
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.132096
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.126976
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.120832
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.12083199999999995
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.119808
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0.09318400000000002
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0.08294399999999999
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.08192
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0.061439999999999995
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0.058368
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.051199999999999996
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0.044031999999999995
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.04096
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0.037888
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.034816
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0.031744
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.023552
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.021504
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.019456
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0.017408
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.01536
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.012288
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.008192
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0.007168
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.003072
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0.003072
+              }
+            },
+            "gpuPassTotalMs": 510.78521599999993,
+            "lstmPassMs": 22.82700799999999,
+            "submissionCount": 286
+          }
+        ],
+        "logs": [
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:51:38.770779 [W:onnxruntime:, session_state.cc:1397 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+          },
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:51:38.771279 [W:onnxruntime:, session_state.cc:1399 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+          }
+        ]
+      },
+      "browser": "firefox/156.0.1",
+      "ok": true,
+      "rawReport": "bench-results/gpu-profile-optimized.json"
+    },
+    {
+      "at": "2026-09-29T00:52:22.928Z",
+      "concurrentUserGpuWork": true,
+      "results": {
+        "done": true,
+        "loadMs": 5012.08,
+        "adapterFacts": {
+          "info": {
+            "vendor": "",
+            "architecture": "",
+            "device": "",
+            "description": ""
+          },
+          "features": [
+            "depth-clip-control",
+            "depth32float-stencil8",
+            "texture-compression-bc",
+            "texture-compression-bc-sliced-3d",
+            "timestamp-query",
+            "indirect-first-instance",
+            "shader-f16",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "float32-filterable",
+            "dual-source-blending",
+            "core-features-and-limits"
+          ]
+        },
+        "deviceFacts": {
+          "features": ["timestamp-query", "shader-f16", "core-features-and-limits"],
+          "requested": {
+            "requiredFeatures": ["timestamp-query", "shader-f16"],
+            "requiredLimits": {
+              "maxBindGroups": 8,
+              "maxStorageBuffersPerShaderStage": 64,
+              "maxStorageBufferBindingSize": 2147483644,
+              "maxBufferSize": 2147483644,
+              "maxComputeWorkgroupStorageSize": 32768,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024,
+              "maxComputeWorkgroupSizeY": 1024,
+              "maxComputeWorkgroupSizeZ": 64,
+              "maxComputeWorkgroupsPerDimension": 65535
+            }
+          }
+        },
+        "threads": 1,
+        "crossOriginIsolated": true,
+        "runs": [
+          {
+            "warmup": true,
+            "start": 5356.26,
+            "api": {
+              "createBuffer": {
+                "count": 200,
+                "hostMs": 2.780000000002474
+              },
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.47999999999592546
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.1000000000003638
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.23999999999978172
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.800000000011096
+              },
+              "createShaderModule": {
+                "count": 109,
+                "hostMs": 1.0200000000058935
+              },
+              "createComputePipelineAsync": {
+                "count": 109,
+                "hostMs": 0.4000000000023647
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 3.0999999999976353
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 12.220000000002983
+              },
+              "beginComputePass": {
+                "count": 1616,
+                "hostMs": 4.680000000013024
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.7799999999942884
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.200000000005275
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.7999999999947249
+              },
+              "end": {
+                "count": 1616,
+                "hostMs": 0.32000000000152795
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.06000000000130967
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 9997.76,
+                "end": 10004.36,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 10055.26,
+                "end": 10104.76,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 13878.8,
+                "end": 13953.16,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 14967.52,
+                "end": 15067.6,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 15189.66,
+                "end": 15269.7,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 9914.6,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 310.58000000000175,
+            "apiHostMs": 31.980000000028667,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 357.9238080000001
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 22.647808000000005
+              },
+              "MatMul": {
+                "passes": 51,
+                "milliseconds": 17.581055999999997
+              },
+              "ReduceMean": {
+                "passes": 94,
+                "milliseconds": 16.635904
+              },
+              "Transpose": {
+                "passes": 250,
+                "milliseconds": 16.294336
+              },
+              "Add": {
+                "passes": 257,
+                "milliseconds": 14.397440000000001
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 12.890112
+              },
+              "Mul": {
+                "passes": 185,
+                "milliseconds": 12.232704000000005
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 10.989568
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 10.368000000000002
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 9.46176
+              },
+              "ConvTranspose2D+Pad+Transpose": {
+                "passes": 1,
+                "milliseconds": 8.415232
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 6.0600320000000005
+              },
+              "MatMul+Transpose": {
+                "passes": 5,
+                "milliseconds": 6.038528
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 5.932032000000001
+              },
+              "ConvTranspose2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 4.928512
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 4.713472
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 4.639744
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.749887999999999
+              },
+              "Sub": {
+                "passes": 44,
+                "milliseconds": 3.5327999999999986
+              },
+              "Sin": {
+                "passes": 44,
+                "milliseconds": 3.0566400000000002
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 2.2128639999999997
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 2.1954559999999996
+              },
+              "MatMul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.132992
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 2.111488
+              },
+              "ReduceMean+Transpose": {
+                "passes": 17,
+                "milliseconds": 0.9625600000000001
+              },
+              "Mul+Sin": {
+                "passes": 7,
+                "milliseconds": 0.9441279999999999
+              },
+              "Add+Gemm+Slice": {
+                "passes": 7,
+                "milliseconds": 0.822272
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.740352
+              },
+              "Div": {
+                "passes": 19,
+                "milliseconds": 0.5928960000000001
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.40038399999999996
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.38502400000000003
+              },
+              "Gemm": {
+                "passes": 3,
+                "milliseconds": 0.30310400000000004
+              },
+              "LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.290816
+              },
+              "LeakyRelu": {
+                "passes": 24,
+                "milliseconds": 0.28672
+              },
+              "MatMul+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.260096
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 6,
+                "milliseconds": 0.244736
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.24166400000000002
+              },
+              "Add+Div+MatMul+Sqrt+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.206848
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.20172799999999996
+              },
+              "Add+LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.19456
+              },
+              "Div+Floor+Mul+Sub": {
+                "passes": 1,
+                "milliseconds": 0.15872
+              },
+              "Concat": {
+                "passes": 11,
+                "milliseconds": 0.13824
+              },
+              "Add+Div+Gemm+Slice+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.135168
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.134144
+              },
+              "LayerNorm": {
+                "passes": 14,
+                "milliseconds": 0.131072
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.121856
+              },
+              "ConvTranspose2D": {
+                "passes": 3,
+                "milliseconds": 0.110592
+              },
+              "Add+Div+Sqrt": {
+                "passes": 7,
+                "milliseconds": 0.110592
+              },
+              "Slice": {
+                "passes": 11,
+                "milliseconds": 0.084992
+              },
+              "Gather": {
+                "passes": 7,
+                "milliseconds": 0.08191999999999999
+              },
+              "Add+Gemm+Mul+ReduceMean+Slice+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.067584
+              },
+              "Div+Sqrt": {
+                "passes": 5,
+                "milliseconds": 0.064512
+              },
+              "Gemm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.057344
+              },
+              "Add+Slice": {
+                "passes": 6,
+                "milliseconds": 0.05632
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.055296
+              },
+              "ResizeNearest2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.052224
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.049152
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.049152
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.049152
+              },
+              "ConvTranspose2D+Slice": {
+                "passes": 1,
+                "milliseconds": 0.045056
+              },
+              "ResizeNearest2D": {
+                "passes": 3,
+                "milliseconds": 0.044032
+              },
+              "Mul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.036864
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.033792
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.026624
+              },
+              "Greater+Where": {
+                "passes": 1,
+                "milliseconds": 0.026624
+              },
+              "Add+Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.0256
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.025599999999999998
+              },
+              "Add+Cast+Sub+Where": {
+                "passes": 1,
+                "milliseconds": 0.023552
+              },
+              "Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.023552
+              },
+              "Add+Sub": {
+                "passes": 1,
+                "milliseconds": 0.02048
+              },
+              "Add+Div+ReduceMean+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.019456
+              },
+              "Add+ReduceMean+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.019456
+              },
+              "And+Cast+Concat+GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.017408
+              },
+              "Where": {
+                "passes": 1,
+                "milliseconds": 0.017408
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.016384
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.014336
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.014336
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.011264
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Pad": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "LeakyRelu+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Add+Gather": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "Div+Gather": {
+                "passes": 1,
+                "milliseconds": 0.007168
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.006144
+              },
+              "Cast": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "Greater": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              }
+            },
+            "gpuPassTotalMs": 570.5701440000001,
+            "lstmPassMs": 26.397696000000003,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 15373.12,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.3800000000046566
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 2.1000000000058208
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.18000000000211003
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.179999999989377
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 3.6199999999898864
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 11.700000000006185
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 3.139999999984866
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.9799999999959255
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.2200000000048021
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.9800000000068394
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.500000000005457
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.040000000000873115
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 15406.36,
+                "end": 15581.66,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 15582.02,
+                "end": 15682.64,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 15717.58,
+                "end": 15990.14,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 16216.42,
+                "end": 16597.22,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 16599.82,
+                "end": 16696.52,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 1324.42,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 1025.9799999999996,
+            "apiHostMs": 28.0199999999968,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 317.315072
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 22.013952
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 19.731455999999994
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 17.198080000000004
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 14.646272000000002
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 13.823999999999996
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 11.573248000000001
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 10.571776
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 10.181632
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 6.874112
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 5.902336
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 5.700608000000001
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 5.231616
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 4.441087999999999
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 4.367360000000001
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 4.295680000000002
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 4.196352
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 3.910656000000001
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.5000320000000005
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.378176
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 2.373632
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.9435520000000002
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 1.661952
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 0.777216
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.6656
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.5631999999999999
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.37990399999999996
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.31744
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.262144
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.243712
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.20479999999999998
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.1945599999999999
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.164864
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.15564799999999998
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.15564799999999998
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.144384
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.139264
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.132096
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.131072
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.12390399999999997
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.119808
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0.09318400000000002
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0.088064
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.080896
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 0.079872
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0.060416
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0.057344
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.050176
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0.043008
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.041984
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0.036864
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.033792
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0.032768
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.022528
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.02048
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0.017408
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.01536
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.014336
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.014335999999999998
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0.009216
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.008192
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.006144
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              }
+            },
+            "gpuPassTotalMs": 500.68582399999997,
+            "lstmPassMs": 23.109631999999994,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 16799.56,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.3599999999969441
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 2.139999999999418
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.19999999999708962
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.3800000000155705
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 3.719999999993888
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 12.839999999967404
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 2.680000000029395
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 0.8800000000010186
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.1199999999989814
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 0.819999999996071
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.3400000000037835
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.020000000000436557
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 16834.18,
+                "end": 17013.28,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 17013.74,
+                "end": 17113.8,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 17146.38,
+                "end": 17419.18,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 17651.74,
+                "end": 18085.62,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 18087.04,
+                "end": 18185.76,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 1387.2799999999988,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6396265029907227,
+            "rms": 0.07390530072129489,
+            "mapWaitUnionMs": 1084.5599999999904,
+            "apiHostMs": 28.5,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 322.74227200000007
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 22.068224000000015
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 19.770367999999998
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 18.536448000000007
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 15.301632000000005
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 13.219840000000001
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 11.703104
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 11.209728
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 10.565632
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 7.954432000000001
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 6.593535999999999
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 4.805631999999999
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 4.7216640000000005
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 3.8615040000000005
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 3.645440000000001
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 3.51744
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.4959359999999995
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 3.472383999999999
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.295232
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 2.640896
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 2.1872640000000003
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.7356800000000001
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 1.569792
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 0.77312
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.744448
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.535552
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.36352
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.320512
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.26521599999999995
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0.247808
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.24268800000000001
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.20070399999999997
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.16383999999999999
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.155648
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.155648
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.14233600000000002
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.13312000000000002
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.13312
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.12287999999999998
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.120832
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.12083199999999997
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.114688
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0.09011199999999998
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0.08396800000000001
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 0.082944
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.080896
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0.062464
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0.057344
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.049152
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.041984
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0.037888
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.032768
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0.032768
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.023552
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.02048
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0.019456
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0.018432
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0.01536
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0.013312
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.013312
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.012288
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.011264
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0.01024
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0.009216
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0.008192
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.008192
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0.007168
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0.006144
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0.00512
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0.004096
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.003072
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0.003072
+              }
+            },
+            "gpuPassTotalMs": 504.6055040000001,
+            "lstmPassMs": 23.065599999999996,
+            "submissionCount": 286
+          }
+        ],
+        "logs": [
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:52:30.617538 [W:onnxruntime:, session_state.cc:1397 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+          },
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:52:30.617918 [W:onnxruntime:, session_state.cc:1399 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+          }
+        ]
+      },
+      "browser": "firefox/156.0.1",
+      "ok": true,
+      "rawReport": "bench-results/gpu-profile-optimized-thread1.json"
+    },
+    {
+      "at": "2026-09-29T00:55:54.885Z",
+      "concurrentUserGpuWork": true,
+      "results": {
+        "done": true,
+        "cellChecks": [
+          {
+            "inputSize": 512,
+            "hiddenSize": 128,
+            "direction": 0,
+            "timestep": 2,
+            "maxErrorVsCpu": [2.7418136596679688e-6, 2.7120113372802734e-6],
+            "maxErrorVsOriginal": 2.7567148208618164e-7,
+            "timing": [
+              {
+                "variant": "original",
+                "cellMs": 0.217088
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.004096
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.008192
+              },
+              {
+                "variant": "original",
+                "cellMs": 0.212992
+              }
+            ]
+          },
+          {
+            "inputSize": 512,
+            "hiddenSize": 256,
+            "direction": 1,
+            "timestep": 2,
+            "maxErrorVsCpu": [2.466142177581787e-6, 2.436339855194092e-6],
+            "maxErrorVsOriginal": 4.76837158203125e-7,
+            "timing": [
+              {
+                "variant": "original",
+                "cellMs": 0.524288
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.008192
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.004096
+              },
+              {
+                "variant": "original",
+                "cellMs": 0.569344
+              }
+            ]
+          },
+          {
+            "inputSize": 256,
+            "hiddenSize": 512,
+            "direction": 0,
+            "timestep": 2,
+            "maxErrorVsCpu": [2.8908252716064453e-6, 2.8908252716064453e-6],
+            "maxErrorVsOriginal": 3.2782554626464844e-7,
+            "timing": [
+              {
+                "variant": "original",
+                "cellMs": 0.618496
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.02048
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.016384
+              },
+              {
+                "variant": "original",
+                "cellMs": 0.516096
+              }
+            ]
+          },
+          {
+            "inputSize": 37,
+            "hiddenSize": 33,
+            "direction": 1,
+            "timestep": 2,
+            "maxErrorVsCpu": [9.685754776000977e-7, 9.685754776000977e-7],
+            "maxErrorVsOriginal": 7.450580596923828e-9,
+            "timing": [
+              {
+                "variant": "original",
+                "cellMs": 0.012288
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.004096
+              },
+              {
+                "variant": "parallel",
+                "cellMs": 0.004096
+              },
+              {
+                "variant": "original",
+                "cellMs": 0.012288
+              }
+            ]
+          }
+        ],
+        "loadMs": 6149.4150000065565,
+        "adapterFacts": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable",
+            "depth-clip-control",
+            "texture-compression-bc-sliced-3d",
+            "clip-distances",
+            "shader-f16",
+            "timestamp-query",
+            "texture-formats-tier2",
+            "primitive-index",
+            "texture-component-swizzle",
+            "subgroups"
+          ]
+        },
+        "deviceFacts": {
+          "features": ["core-features-and-limits", "timestamp-query", "shader-f16", "subgroups"],
+          "requested": {
+            "requiredFeatures": ["timestamp-query", "shader-f16", "subgroups"],
+            "requiredLimits": {
+              "maxBindGroups": 4,
+              "maxStorageBuffersPerShaderStage": 16,
+              "maxStorageBufferBindingSize": 2147483644,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupStorageSize": 32768,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024,
+              "maxComputeWorkgroupSizeY": 1024,
+              "maxComputeWorkgroupSizeZ": 64,
+              "maxComputeWorkgroupsPerDimension": 65535
+            }
+          }
+        },
+        "threads": 4,
+        "crossOriginIsolated": true,
+        "runs": [
+          {
+            "warmup": true,
+            "start": 6972.29999999702,
+            "api": {
+              "createBuffer": {
+                "count": 200,
+                "hostMs": 1.219999983906746
+              },
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.6600001454353333
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.05499999225139618
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.4450000673532486
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 3.4150000363588333
+              },
+              "createShaderModule": {
+                "count": 109,
+                "hostMs": 1.9799999445676804
+              },
+              "createComputePipelineAsync": {
+                "count": 109,
+                "hostMs": 1.699999988079071
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 6.09999980032444
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 26.15500019490719
+              },
+              "beginComputePass": {
+                "count": 1616,
+                "hostMs": 5.664999887347221
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 1.5599999874830246
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.950000062584877
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 1.3749999403953552
+              },
+              "end": {
+                "count": 1616,
+                "hostMs": 0.4599999785423279
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.06999999284744263
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 8632.27499999106,
+                "end": 8637.17499999702,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 8704.179999992251,
+                "end": 8707.254999995232,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 10228.039999991655,
+                "end": 10231.29999999702,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 11132.390000000596,
+                "end": 11210.484999999404,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 11349.67499999702,
+                "end": 11354.584999993443,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 4384.8499999940395,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6220928430557251,
+            "rms": 0.07389192313263045,
+            "mapWaitUnionMs": 94.24000000953674,
+            "apiHostMs": 52.810000002384186,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 134.217728
+              },
+              "Transpose": {
+                "passes": 250,
+                "milliseconds": 21.69241599999999
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 21.037056000000007
+              },
+              "Add": {
+                "passes": 257,
+                "milliseconds": 20.512767999999983
+              },
+              "ReduceMean": {
+                "passes": 94,
+                "milliseconds": 14.41791999999999
+              },
+              "Mul": {
+                "passes": 185,
+                "milliseconds": 14.024703999999979
+              },
+              "ConvTranspose2D+Pad+Transpose": {
+                "passes": 1,
+                "milliseconds": 6.356992
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 5.5705599999999995
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 4.784127999999998
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 4.58752
+              },
+              "ConvTranspose2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 4.58752
+              },
+              "Sub": {
+                "passes": 44,
+                "milliseconds": 3.9976960000000004
+              },
+              "Sin": {
+                "passes": 44,
+                "milliseconds": 3.8010880000000005
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 3.4734080000000005
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.4078720000000002
+              },
+              "MatMul": {
+                "passes": 51,
+                "milliseconds": 2.8180479999999997
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 1.7039360000000003
+              },
+              "Mul+Sin": {
+                "passes": 7,
+                "milliseconds": 1.6384
+              },
+              "MatMul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 1.114112
+              },
+              "ReduceMean+Transpose": {
+                "passes": 17,
+                "milliseconds": 0.98304
+              },
+              "Div": {
+                "passes": 19,
+                "milliseconds": 0.9175039999999999
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 0.7864320000000001
+              },
+              "Add+Gemm+Slice": {
+                "passes": 7,
+                "milliseconds": 0.7864319999999999
+              },
+              "MatMul+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.720896
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 0.65536
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.65536
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 0.589824
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.393216
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.393216
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.39321599999999995
+              },
+              "LeakyRelu": {
+                "passes": 24,
+                "milliseconds": 0.262144
+              },
+              "Div+Floor+Mul+Sub": {
+                "passes": 1,
+                "milliseconds": 0.262144
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.196608
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 6,
+                "milliseconds": 0.196608
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.196608
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.196608
+              },
+              "Concat": {
+                "passes": 11,
+                "milliseconds": 0.131072
+              },
+              "ConvTranspose2D": {
+                "passes": 3,
+                "milliseconds": 0.131072
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.131072
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.131072
+              },
+              "Gather": {
+                "passes": 7,
+                "milliseconds": 0.065536
+              },
+              "Add+LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+Div+MatMul+Sqrt+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "MatMul+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "LayerNorm+MatMul": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "LayerNorm": {
+                "passes": 14,
+                "milliseconds": 0.065536
+              },
+              "Slice": {
+                "passes": 11,
+                "milliseconds": 0.065536
+              },
+              "ResizeNearest2D": {
+                "passes": 3,
+                "milliseconds": 0.065536
+              },
+              "Add+Gemm+Mul+ReduceMean+Slice+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.065536
+              },
+              "Add+Div+Sqrt": {
+                "passes": 7,
+                "milliseconds": 0.065536
+              },
+              "Add+Div+ReduceMean+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+Div+Gemm+Slice+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Mul+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "ResizeNearest2D+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Greater+Where": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Where": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "ConvTranspose2D+Slice": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+Gather": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Add+Cast+Sub+Where": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Slice": {
+                "passes": 6,
+                "milliseconds": 0
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Gemm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Cast": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "And+Cast+Concat+GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Gemm": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Add+Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+Sqrt": {
+                "passes": 5,
+                "milliseconds": 0
+              },
+              "Mul+ReduceMean+Sub+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "LeakyRelu+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Add+ReduceMean+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Pad": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Sub": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Greater": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+Gather": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0
+              }
+            },
+            "gpuPassTotalMs": 284.09855999999996,
+            "lstmPassMs": 24.444928000000008,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 11387.364999994636,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.42000000178813934
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 0.41999998688697815
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.024999991059303284
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.3250000923871994
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 2.8299999684095383
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 4.000000089406967
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 20.24500009417534
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 3.9550002217292786
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 1.195000022649765
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.2050000131130219
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 1.1850001811981201
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.3949999064207077
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.06499999761581421
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 11426.454999998212,
+                "end": 11430.444999992847,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 11430.934999987483,
+                "end": 11434.459999993443,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 11470.394999995828,
+                "end": 11493.02499999106,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 11667.634999990463,
+                "end": 11953.109999999404,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 11954.804999992251,
+                "end": 11957.984999999404,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 571.3400000035763,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6220928430557251,
+            "rms": 0.07389192313263045,
+            "mapWaitUnionMs": 318.80000001192093,
+            "apiHostMs": 36.26500056684017,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 129.17145600000006
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 21.43027200000001
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 21.2992
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 15.925247999999984
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 13.893631999999993
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 12.713984
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 12.45183999999998
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 6.8157440000000005
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 6.029311999999997
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 5.308416
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 5.046271999999999
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 4.128768000000001
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.801088000000001
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 3.145728
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 2.5559039999999995
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.9005440000000002
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 1.8350080000000002
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 1.769472
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 1.6383999999999999
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.8519680000000001
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 0.7208960000000001
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 0.7208960000000001
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 0.720896
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.720896
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.32767999999999997
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.32767999999999997
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.32767999999999997
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.32767999999999997
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.196608
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.196608
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.196608
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.196608
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.196608
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0.131072
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.131072
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.131072
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.131072
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.131072
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0.131072
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.131072
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.131072
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0.065536
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.065536
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0.065536
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0.065536
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0.065536
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0.065536
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0.065536
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0
+              }
+            },
+            "gpuPassTotalMs": 278.72460800000005,
+            "lstmPassMs": 24.444927999999997,
+            "submissionCount": 286
+          },
+          {
+            "warmup": false,
+            "start": 11968.519999995828,
+            "api": {
+              "createCommandEncoder": {
+                "count": 286,
+                "hostMs": 0.4400000274181366
+              },
+              "createBuffer": {
+                "count": 35,
+                "hostMs": 0.46500007808208466
+              },
+              "copyBufferToBuffer": {
+                "count": 37,
+                "hostMs": 0.02499997615814209
+              },
+              "finish": {
+                "count": 286,
+                "hostMs": 0.33500000834465027
+              },
+              "submit": {
+                "count": 286,
+                "hostMs": 2.739999994635582
+              },
+              "writeBuffer": {
+                "count": 4232,
+                "hostMs": 4.154999822378159
+              },
+              "createBindGroup": {
+                "count": 4232,
+                "hostMs": 19.90499997138977
+              },
+              "beginComputePass": {
+                "count": 1683,
+                "hostMs": 3.520000234246254
+              },
+              "setPipeline": {
+                "count": 4232,
+                "hostMs": 1.1400000005960464
+              },
+              "setBindGroup": {
+                "count": 4232,
+                "hostMs": 1.4849997460842133
+              },
+              "dispatchWorkgroups": {
+                "count": 4232,
+                "hostMs": 1.0650001168251038
+              },
+              "end": {
+                "count": 1683,
+                "hostMs": 0.4650000333786011
+              },
+              "mapAsync": {
+                "count": 5,
+                "hostMs": 0.05499999225139618
+              }
+            },
+            "dispatches": {
+              "Gather": 9,
+              "Add": 380,
+              "LayerNorm": 19,
+              "MatMul": 113,
+              "Sqrt": 90,
+              "Div": 94,
+              "Transpose": 441,
+              "Mul": 267,
+              "Expand": 2,
+              "Sub": 68,
+              "Cast": 4,
+              "Where": 3,
+              "Softmax": 12,
+              "FastGelu": 12,
+              "SkipLayerNorm": 12,
+              "Slice": 153,
+              "Concat": 12,
+              "LstmStateCopy": 48,
+              "LstmCell": 2054,
+              "Gemm": 73,
+              "Sigmoid": 1,
+              "ReduceSum": 1,
+              "Clip": 1,
+              "GreaterOrEqual": 1,
+              "And": 1,
+              "Conv2dMM": 77,
+              "LeakyRelu": 28,
+              "ReduceMean": 130,
+              "ResizeNearest2D": 4,
+              "ConvTranspose2D": 6,
+              "Floor": 1,
+              "ResizeTrilinear": 2,
+              "CumSum": 1,
+              "Sin": 51,
+              "Greater": 3,
+              "Tanh": 1,
+              "Pad": 2,
+              "Atan": 1,
+              "Less": 1,
+              "Pow": 50,
+              "Exp": 1,
+              "Cos": 1,
+              "ScatterND": 1
+            },
+            "maps": [
+              {
+                "start": 12005.625,
+                "end": 12008.494999989867,
+                "mode": 1,
+                "bytes": 560,
+                "label": ""
+              },
+              {
+                "start": 12008.739999994636,
+                "end": 12011.444999992847,
+                "mode": 1,
+                "bytes": 1104,
+                "label": ""
+              },
+              {
+                "start": 12043.894999995828,
+                "end": 12067.579999998212,
+                "mode": 1,
+                "bytes": 808880,
+                "label": ""
+              },
+              {
+                "start": 12251.52499999106,
+                "end": 12535.679999992251,
+                "mode": 1,
+                "bytes": 32,
+                "label": ""
+              },
+              {
+                "start": 12536.574999988079,
+                "end": 12539.909999996424,
+                "mode": 1,
+                "bytes": 808800,
+                "label": ""
+              }
+            ],
+            "uploadBytes": 197008,
+            "elapsedMs": 572.1050000041723,
+            "samples": 202200,
+            "audioSeconds": 8.425,
+            "peak": 0.6220928430557251,
+            "rms": 0.07389192313263045,
+            "mapWaitUnionMs": 316.75,
+            "apiHostMs": 35.79500000178814,
+            "gpuPassGroups": {
+              "Conv2dMM+Transpose": {
+                "passes": 74,
+                "milliseconds": 137.49452799999997
+              },
+              "LstmCell": {
+                "passes": 110,
+                "milliseconds": 20.578304000000006
+              },
+              "Transpose": {
+                "passes": 271,
+                "milliseconds": 19.922943999999998
+              },
+              "ReduceMean": {
+                "passes": 99,
+                "milliseconds": 16.05631999999999
+              },
+              "Add": {
+                "passes": 268,
+                "milliseconds": 14.94220799999998
+              },
+              "Mul": {
+                "passes": 197,
+                "milliseconds": 11.40326399999998
+              },
+              "ConvTranspose2D": {
+                "passes": 6,
+                "milliseconds": 11.337728
+              },
+              "Conv2dMM": {
+                "passes": 2,
+                "milliseconds": 5.439488
+              },
+              "Mul+Slice": {
+                "passes": 49,
+                "milliseconds": 5.439487999999999
+              },
+              "Add+Div+Gemm+Slice": {
+                "passes": 35,
+                "milliseconds": 5.439487999999997
+              },
+              "LstmCell+LstmStateCopy": {
+                "passes": 24,
+                "milliseconds": 4.063232
+              },
+              "Sub": {
+                "passes": 49,
+                "milliseconds": 3.932160000000001
+              },
+              "Pow": {
+                "passes": 50,
+                "milliseconds": 3.801088000000001
+              },
+              "Sin": {
+                "passes": 50,
+                "milliseconds": 3.014655999999999
+              },
+              "MatMul": {
+                "passes": 54,
+                "milliseconds": 2.2282240000000004
+              },
+              "FastGelu+MatMul": {
+                "passes": 12,
+                "milliseconds": 1.7694720000000004
+              },
+              "Add+MatMul+SkipLayerNorm": {
+                "passes": 11,
+                "milliseconds": 1.7694720000000002
+              },
+              "MatMul+Transpose": {
+                "passes": 7,
+                "milliseconds": 0.8519680000000001
+              },
+              "Add+Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.786432
+              },
+              "Add+MatMul+Softmax": {
+                "passes": 12,
+                "milliseconds": 0.65536
+              },
+              "Div+MatMul+Sqrt+Transpose": {
+                "passes": 11,
+                "milliseconds": 0.65536
+              },
+              "Gemm+MatMul+Slice+Transpose": {
+                "passes": 2,
+                "milliseconds": 0.524288
+              },
+              "Add+Gemm+Slice": {
+                "passes": 8,
+                "milliseconds": 0.524288
+              },
+              "Div": {
+                "passes": 20,
+                "milliseconds": 0.45875199999999994
+              },
+              "Pad": {
+                "passes": 2,
+                "milliseconds": 0.32768
+              },
+              "Add+Gemm+Slice+Transpose": {
+                "passes": 9,
+                "milliseconds": 0.32767999999999997
+              },
+              "ReduceMean+Transpose": {
+                "passes": 20,
+                "milliseconds": 0.32767999999999997
+              },
+              "Mul+Sub": {
+                "passes": 14,
+                "milliseconds": 0.32767999999999997
+              },
+              "LeakyRelu": {
+                "passes": 25,
+                "milliseconds": 0.262144
+              },
+              "Div+Gemm": {
+                "passes": 3,
+                "milliseconds": 0.262144
+              },
+              "LayerNorm": {
+                "passes": 16,
+                "milliseconds": 0.131072
+              },
+              "Concat": {
+                "passes": 12,
+                "milliseconds": 0.131072
+              },
+              "Gemm": {
+                "passes": 5,
+                "milliseconds": 0.131072
+              },
+              "MatMul+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.131072
+              },
+              "Add+Div+ReduceMean+Sqrt+Transpose": {
+                "passes": 5,
+                "milliseconds": 0.131072
+              },
+              "CumSum+Mul+Transpose": {
+                "passes": 1,
+                "milliseconds": 0.131072
+              },
+              "Div+Gemm+Slice": {
+                "passes": 2,
+                "milliseconds": 0.131072
+              },
+              "Add+Div+Sqrt": {
+                "passes": 10,
+                "milliseconds": 0.065536
+              },
+              "Div+Floor": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Mul+Sin": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Less": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Sqrt": {
+                "passes": 45,
+                "milliseconds": 0.065536
+              },
+              "Exp": {
+                "passes": 1,
+                "milliseconds": 0.065536
+              },
+              "Gather": {
+                "passes": 9,
+                "milliseconds": 0
+              },
+              "Add+MatMul": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+Sqrt": {
+                "passes": 6,
+                "milliseconds": 0
+              },
+              "Expand": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Cast+Where": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "SkipLayerNorm": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Slice": {
+                "passes": 14,
+                "milliseconds": 0
+              },
+              "LstmStateCopy": {
+                "passes": 4,
+                "milliseconds": 0
+              },
+              "LayerNorm+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Sigmoid": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ReduceSum": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Clip": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Cast": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "GreaterOrEqual": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "And": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "LayerNorm+LeakyRelu": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Gemm+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Add+Slice+Transpose": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "Add+Slice": {
+                "passes": 5,
+                "milliseconds": 0
+              },
+              "Add+Sqrt": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ResizeNearest2D": {
+                "passes": 4,
+                "milliseconds": 0
+              },
+              "Mul+ReduceMean+Sub": {
+                "passes": 3,
+                "milliseconds": 0
+              },
+              "ReduceMean+Sub": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Conv2dMM+Gemm+Slice+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+ReduceMean+Transpose": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Div+LeakyRelu": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ResizeTrilinear": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Cast+Greater": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Add+Tanh": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Atan": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "Greater": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Where": {
+                "passes": 2,
+                "milliseconds": 0
+              },
+              "Cos": {
+                "passes": 1,
+                "milliseconds": 0
+              },
+              "ScatterND": {
+                "passes": 1,
+                "milliseconds": 0
+              }
+            },
+            "gpuPassTotalMs": 276.23423999999994,
+            "lstmPassMs": 24.641536000000006,
+            "submissionCount": 286
+          }
+        ],
+        "logs": [
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:56:02.306333 [W:onnxruntime:, session_state.cc:1397 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+          },
+          {
+            "method": "error",
+            "text": "\u001b[0;93m2026-09-28 17:56:02.307433 [W:onnxruntime:, session_state.cc:1399 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+          }
+        ]
+      },
+      "browser": "Edg/154.0.4258.37",
+      "ok": true,
+      "rawReport": "bench-results/gpu-profile-optimized-edge-compatible.json"
+    }
+  ]
+}

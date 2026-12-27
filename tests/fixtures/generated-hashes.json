@@ -1,0 +1,58 @@
+{
+  "ordinary-chapters.epub": {
+    "sha256": "860fb87d0c4739063ff1a68b28f703516908a470a9a5d3b7f0aac728c4bc0719",
+    "bytes": 3746
+  },
+  "spine-order.epub": {
+    "sha256": "b080fc993899b89917f9758d5c534e733fc71ef35468f6c63d738cdbaa4b53d7",
+    "bytes": 4655
+  },
+  "footnotes-front.epub": {
+    "sha256": "87ceea0e6d486ca23aa89372d27394887db79974cfcf94531d41788d43eb85ea",
+    "bytes": 5478
+  },
+  "large-book.epub": {
+    "sha256": "cbd7ef1009d25402e8f0e0b5ec0998e7f84b0eec2a1b73b7a639ee2a222b196c",
+    "bytes": 51596
+  },
+  "sample.pdf": {
+    "sha256": "d19aab8ebc7d233f946c2d1a2c1f6060ce06cc17d1f2ac8aa1a0959a0d1ae7a7",
+    "bytes": 2037
+  },
+  "scanned.pdf": {
+    "sha256": "78784e29484ed733fc1e1a2e03d72cec5dc2dd034831c0d432bde7590f87effc",
+    "bytes": 602
+  },
+  "columns.pdf": {
+    "sha256": "d8135963d6fd4c372b150add0618183c449de73265e8854cc4a6e3b3d063db77",
+    "bytes": 1662
+  },
+  "headers.pdf": {
+    "sha256": "4b9b989388dd4874d11566cfdd038051ae20f149b31156d0cb100e3feb2cff17",
+    "bytes": 3800
+  },
+  "rotated.pdf": {
+    "sha256": "4776864f652d6eebd354ea6a8d32b893ddea6498dc7052f9759719647d1b7182",
+    "bytes": 1206
+  },
+  "narration.html": {
+    "sha256": "9e5909b47766b2ae91f551d5714fee827e7bfb7c4a18ecd629874bc5179c76ba",
+    "bytes": 333
+  },
+  "narration.md": {
+    "sha256": "59213ed943f218fa12d408b2bd01ac4d58125a8a13613155eae4008ec91aa3ac",
+    "bytes": 179
+  },
+  "narration.fb2": {
+    "sha256": "2b6fc8514d63f5f6f12165ee2034f83f3b0bc8182179d49b1a52e6756dc4bc33",
+    "bytes": 506
+  },
+  "narration.docx": {
+    "sha256": "fb796d3f33bcf4f6e9f3eb36a79535410bf8432df36643dd2a7789ade364679e",
+    "bytes": 1673
+  },
+  "narration.odt": {
+    "sha256": "2e1ba5e67e4d997d97194419cbef92baa662e7b237fa406c052ad7a912322b46",
+    "bytes": 1394
+  }
+}

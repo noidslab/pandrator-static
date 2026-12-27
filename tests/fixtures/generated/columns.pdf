@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 433 >>
+stream
+BT /F1 11 Tf 72 720 Td (PageOne left line one begins the story.) Tj ET
+BT /F1 11 Tf 72 703 Td (PageOne left line two keeps going here.) Tj ET
+BT /F1 11 Tf 72 686 Td (PageOne left line three ends the half.) Tj ET
+BT /F1 11 Tf 320 720 Td (PageOne right line one opens measure two.) Tj ET
+BT /F1 11 Tf 320 703 Td (PageOne right line two follows the order.) Tj ET
+BT /F1 11 Tf 320 686 Td (PageOne right line three finishes neatly.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 433 >>
+stream
+BT /F1 11 Tf 72 720 Td (PageTwo left line one begins the story.) Tj ET
+BT /F1 11 Tf 72 703 Td (PageTwo left line two keeps going here.) Tj ET
+BT /F1 11 Tf 72 686 Td (PageTwo left line three ends the half.) Tj ET
+BT /F1 11 Tf 320 720 Td (PageTwo right line one opens measure two.) Tj ET
+BT /F1 11 Tf 320 703 Td (PageTwo right line two follows the order.) Tj ET
+BT /F1 11 Tf 320 686 Td (PageTwo right line three finishes neatly.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000000828 00000 n 
+0000000954 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1438
+%%EOF

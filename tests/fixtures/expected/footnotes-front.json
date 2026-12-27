@@ -1,0 +1,18 @@
+{
+  "fixture": "footnotes-front.epub",
+  "result": {
+    "category": "normal",
+    "errorCode": null,
+    "errorType": null,
+    "message": "EPUB narrative text was extracted.",
+    "ok": true,
+    "probe": {
+      "encryptedNarrativeResources": [],
+      "imageCount": 0,
+      "narrativeDocumentCount": 4,
+      "rawVisibleTextChars": 0
+    },
+    "text": "[[Chapter]]Chapter One: The Lamp\n\n\n\nThe keeper lit the lamp at six, as he had every evening since 19121, and the beam began its slow arithmetic across the bay. [Footnote: The lamp was installed in the spring of 1912 after the winter storm.]\n\n\n\nSailors claimed the light could count ships; the keeper knew it only counted weather."
+  },
+  "forbiddenModules": []
+}

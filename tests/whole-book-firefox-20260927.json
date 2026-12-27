@@ -1,0 +1,218 @@
+{
+  "date": "2026-09-27",
+  "status": "Main whole-book workflow passed; optional final chapter export stopped to honor preference for shorter testing.",
+  "browser": "firefox/156.0.1",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "book": {
+    "name": "the-strange-case-of-dr-jekyll-and-mr-hyde.epub",
+    "sha256": "2fb4cc132937360fedf1548e815188a5ac27cf5b383f523bc181e0234e1eb5c8"
+  },
+  "nativeParity": {
+    "segments": 910,
+    "chapters": 10,
+    "sourceCharacters": 139209,
+    "result": "All text, chapter assignments and boundaries match native preprocessing, except the deliberate Mr. to Mister opening edit."
+  },
+  "generation": {
+    "ready": 910,
+    "audioSeconds": 8631.225000000011,
+    "backend": "webgpu/fp32",
+    "errors": [],
+    "uniqueTakeCount": 910,
+    "resumedWithoutReplacingSavedTakes": 8
+  },
+  "memory": {
+    "peakBrowserWorkingSetMiB": 3553.8,
+    "limits": "Process working set includes isolated Firefox and descendants, excludes GPU VRAM. Firefox exposes no JS heap metric here. Numerical join checks do not replace human listening."
+  },
+  "progressReads": {
+    "baselineFirstFiveTakes": 10992,
+    "batchedFirstFiveTakes": 85
+  },
+  "exports": [
+    {
+      "file": "book.wav",
+      "format": "wav",
+      "scope": {
+        "kind": "book"
+      },
+      "bytes": 419516444
+    },
+    {
+      "file": "book.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "book"
+      },
+      "bytes": 69919872
+    },
+    {
+      "file": "chapter-2.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-ef189133cfe5424b84fbd30ca54110b6",
+        "title": "STORY OF THE DOOR"
+      },
+      "bytes": 6335232
+    },
+    {
+      "file": "chapter-3.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-54ab7429ff4648269c6a5c7b3dd6370f",
+        "title": "SEARCH FOR MR. HYDE"
+      },
+      "bytes": 8163264
+    },
+    {
+      "file": "chapter-4.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-9ac96c0f9941441b9a3554afdb854db5",
+        "title": "DR. JEKYLL WAS QUITE AT EASE"
+      },
+      "bytes": 2167488
+    },
+    {
+      "file": "chapter-5.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-7d62deeba0db4fe4b9a1c87f62ccad0f",
+        "title": "THE CAREW MURDER CASE"
+      },
+      "bytes": 4555200
+    },
+    {
+      "file": "chapter-6.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-e78a846f3ae54fe7adc287e35138bb1f",
+        "title": "INCIDENT OF THE LETTER"
+      },
+      "bytes": 4518336
+    },
+    {
+      "file": "chapter-7.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-f39427d5b8a54823a1551a52e9f371e8",
+        "title": "INCIDENT OF DR. LANYON"
+      },
+      "bytes": 4046592
+    },
+    {
+      "file": "chapter-8.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-4fa8f9ffa5fd49ab9ee68725c903b1e6",
+        "title": "INCIDENT AT THE WINDOW"
+      },
+      "bytes": 1488384
+    },
+    {
+      "file": "chapter-9.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-e2c532bc0f4e4d5ab79a821973763e9b",
+        "title": "THE LAST NIGHT"
+      },
+      "bytes": 11875008
+    },
+    {
+      "file": "chapter-10.mp3",
+      "format": "mp3",
+      "scope": {
+        "kind": "chapter",
+        "chapterId": "chap-8e8e42beb8c24c91b1d661e71cd16722",
+        "title": "DR. LANYON'S NARRATIVE"
+      },
+      "bytes": 7597632
+    }
+  ],
+  "quickAudioCheck": {
+    "check": "Quick structural and boundary check; no full audio decode or listening signoff",
+    "segments": 910,
+    "wavFrames": 209758200,
+    "durationSeconds": 8739.925,
+    "maxBoundaryJump": 0.0,
+    "pauseSamplesZero": true,
+    "mp3Metadata": [
+      {
+        "file": "book.mp3",
+        "durationSeconds": 8739.984
+      },
+      {
+        "file": "chapter-2.mp3",
+        "durationSeconds": 791.904
+      },
+      {
+        "file": "chapter-3.mp3",
+        "durationSeconds": 1020.408
+      },
+      {
+        "file": "chapter-4.mp3",
+        "durationSeconds": 270.936
+      },
+      {
+        "file": "chapter-5.mp3",
+        "durationSeconds": 569.4
+      },
+      {
+        "file": "chapter-6.mp3",
+        "durationSeconds": 564.792
+      },
+      {
+        "file": "chapter-7.mp3",
+        "durationSeconds": 505.824
+      },
+      {
+        "file": "chapter-8.mp3",
+        "durationSeconds": 186.048
+      },
+      {
+        "file": "chapter-9.mp3",
+        "durationSeconds": 1484.376
+      },
+      {
+        "file": "chapter-10.mp3",
+        "durationSeconds": 949.704
+      }
+    ]
+  },
+  "exportSoak": {
+    "syntheticAudioHours": 10.05,
+    "mp3MB": 289,
+    "seconds": 356,
+    "heapGrowthMB": 41,
+    "arrayBufferGrowthMB": 63
+  },
+  "checks": {
+    "unit": 133,
+    "integration": 93,
+    "focusedBrowser": 2,
+    "longExport": 1,
+    "svelteErrors": 0,
+    "svelteWarnings": 0,
+    "lint": "passed"
+  },
+  "limits": [
+    "No full independent audio decode or transcription pass; human listening gates remain open.",
+    "Full-book and long soak tests are opt-in; use short representative fixtures for routine checks."
+  ],
+  "artifacts": "/tmp/pandrator-firefox-book-fixed",
+  "sourceSha256": {
+    "web-browser/src/App.svelte": "b5fe1ba1dd7a2d39a6168009d7eb6acbc123056852bb99ee048aa61270592cfe",
+    "web-browser/src/lib/jobs/engine.ts": "83c9766725fe614769c46f53354e0ceb9501bde30d8ad4784105ebb3282af9e5",
+    "web-browser/src/lib/components/steps/GenerateStep.svelte": "f02517690e625f76a5102779c3c844c39935b3ca74c48cefd10ee0c1b4d9fe2a",
+    "web-browser/src/lib/storage/recovery.ts": "7a1dfb824d5defd8a2191784c9ed46e2dfd817a3b9320be4596f08af246d4bf4",
+    "web-browser/package-lock.json": "85e375e3048694f76a31042b7f6a80333196bac21602f493e5b09d4f77dd1d32"
+  }
+}

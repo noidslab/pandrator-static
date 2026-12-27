@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 8 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 436 >>
+stream
+BT /F1 16 Tf 72 720 Td (Chapter One) Tj ET
+BT /F1 11 Tf 72 698 Td (Alpha paragraph sentence one describes the quiet field at dawn.) Tj ET
+BT /F1 11 Tf 72 681 Td (Alpha paragraph sentence two continues with a longer wandering line that) Tj ET
+BT /F1 11 Tf 72 664 Td (crosses the page in a second visual line of ordinary prose text.) Tj ET
+BT /F1 11 Tf 72 647 Td (Alpha paragraph sentence three closes the first block of narration.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 449 >>
+stream
+BT /F1 16 Tf 72 720 Td (Chapter Two) Tj ET
+BT /F1 11 Tf 72 698 Td (Beta paragraph sentence one opens the second chapter of the fixture book.) Tj ET
+BT /F1 11 Tf 72 681 Td (Beta paragraph sentence two keeps the text comfortably above the scanned) Tj ET
+BT /F1 11 Tf 72 664 Td (PDF threshold so the text-native path is selected for this import.) Tj ET
+BT /F1 11 Tf 72 647 Td (Beta paragraph sentence three finishes the sample narration cleanly.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Outlines /First 9 0 R /Last 10 0 R /Count 2 >>
+endobj
+9 0 obj
+<< /Title (Chapter One) /Parent 8 0 R /Dest [4 0 R /XYZ null null null] /Next 10 0 R >>
+endobj
+10 0 obj
+<< /Title (Chapter Two) /Parent 8 0 R /Dest [6 0 R /XYZ null null null] /Prev 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000074 00000 n 
+0000000137 00000 n 
+0000000234 00000 n 
+0000000360 00000 n 
+0000000847 00000 n 
+0000000973 00000 n 
+0000001473 00000 n 
+0000001545 00000 n 
+0000001648 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+1751
+%%EOF

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+public/runtime/
+public/python/
+public/models/
+*.log
+
+__pycache__/
+*.pyc
+review-notes/soak/
+
+# Separate original Pandrator checkout; not part of this app.
+/native-pandrator/
+
+bench-results/

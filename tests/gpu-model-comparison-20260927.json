@@ -1,0 +1,90 @@
+{
+  "at": "2026-09-28T00:35:55.301Z",
+  "results": [
+    {
+      "dtype": "fp32",
+      "samples": [
+        {
+          "repeat": 0,
+          "dtype": "fp32",
+          "loadMs": 5325.86,
+          "inferenceMs": 9515.779999999999,
+          "dispatches": 4298,
+          "sampleRate": 24000,
+          "samples": 210000,
+          "peak": 0.5853661894798279,
+          "rms": 0.07405640826644998,
+          "nonfinite": 0
+        },
+        {
+          "repeat": 1,
+          "dtype": "fp32",
+          "loadMs": 5325.86,
+          "inferenceMs": 2491.199999999999,
+          "dispatches": 4298,
+          "sampleRate": 24000,
+          "samples": 210000,
+          "peak": 0.5853661894798279,
+          "rms": 0.07405640826644998,
+          "nonfinite": 0
+        },
+        {
+          "repeat": 2,
+          "dtype": "fp32",
+          "loadMs": 5325.86,
+          "inferenceMs": 2466.579999999998,
+          "dispatches": 4298,
+          "sampleRate": 24000,
+          "samples": 210000,
+          "peak": 0.5853661894798279,
+          "rms": 0.07405640826644998,
+          "nonfinite": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "dtype": "q8",
+      "samples": [
+        {
+          "repeat": 0,
+          "dtype": "q8",
+          "loadMs": 2903.7200000000003,
+          "inferenceMs": 28504.88,
+          "dispatches": 2610,
+          "sampleRate": 24000,
+          "samples": 207600,
+          "peak": 0.579405665397644,
+          "rms": 0.0720209058665613,
+          "nonfinite": 0
+        },
+        {
+          "repeat": 1,
+          "dtype": "q8",
+          "loadMs": 2903.7200000000003,
+          "inferenceMs": 24422.26,
+          "dispatches": 2610,
+          "sampleRate": 24000,
+          "samples": 207600,
+          "peak": 0.579405665397644,
+          "rms": 0.0720209058665613,
+          "nonfinite": 0
+        },
+        {
+          "repeat": 2,
+          "dtype": "q8",
+          "loadMs": 2903.7200000000003,
+          "inferenceMs": 24563.039999999994,
+          "dispatches": 2610,
+          "sampleRate": 24000,
+          "samples": 207600,
+          "peak": 0.579405665397644,
+          "rms": 0.0720209058665613,
+          "nonfinite": 0
+        }
+      ],
+      "error": null
+    }
+  ],
+  "browser": "firefox/156.0.1"
+}

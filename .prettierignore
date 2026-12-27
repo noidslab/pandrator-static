@@ -1,0 +1,18 @@
+dist/
+node_modules/
+playwright-report/
+test-results/
+public/runtime/
+public/python/
+public/models/
+tests/fixtures/generated/
+*.log
+
+# Preserve the original specification and historical reports verbatim.
+static-pandrator.md
+docs/history/
+
+# Separate original Pandrator checkout; not part of this app.
+/native-pandrator/
+
+bench-results/
