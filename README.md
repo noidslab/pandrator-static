@@ -60,12 +60,14 @@ its contents to any static file server, at the top level or in a subfolder such 
 The server must:
 
 - **use HTTPS.** Only `localhost` and `127.0.0.1` work without it.
-- **accept large files.** The largest is 257 MB.
+- **accept files of 25 MB.** The build cuts larger voice files into parts, and the app
+  joins them again while it downloads.
 - **send JavaScript for `.mjs` files** (`Content-Type: text/javascript`), and
   `application/wasm` for `.wasm`.
 
 Two headers are optional. They let converting on the CPU use several cores; the GPU
-does not need them:
+does not need them. Hosts that read a `_headers` file, such as Cloudflare Pages and
+Netlify, get them from the one in `dist/`; it must be in the top folder of the site.
 
 ```
 Cross-Origin-Opener-Policy: same-origin
@@ -86,6 +88,16 @@ Older nginx versions do not know `.mjs`. If books fail to open, add `mjs` to the
 JavaScript line in `mime.types`.
 
 [Tested host requirements](#tested-host-requirements) has the details.
+
+#### Cloudflare Pages
+
+The free plan is enough. Build on your own computer, then upload the folder:
+
+```sh
+npm run build
+npx wrangler login
+npx wrangler pages deploy dist --project-name my-audiobooks
+```
 
 ### Put your own menu around it
 
@@ -356,6 +368,12 @@ contract, packaging, CPython/Pyodide parity, types, style, and model-free tests.
 [Runtime qualification](.github/workflows/runtime.yml) separately checks real
 synthesis and browser workflows for relevant changes. Hardware WebGPU remains
 an explicit qualification run. No workflow installs desktop Pandrator.
+
+The build cuts every model file above 24 MiB into parts, because some hosts accept no
+file above 25 MiB (`scripts/split-large-files.mjs`). `dist/models/*/MANIFEST.json` lists
+the parts below the file they belong to, and `src/lib/assets/split-files.ts` joins them
+for the speech engines, which ask for the whole file. The service worker saves the
+parts. `public/` and the development server keep whole files.
 
 ## Tested host requirements
 

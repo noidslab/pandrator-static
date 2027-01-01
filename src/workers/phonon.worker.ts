@@ -5,6 +5,12 @@
  * is idle most of the time. Where the GPU has a clock, the figures Phonon reports
  * for each passage also get `gpuMs`, the time the GPU was calculating.
  */
+import {
+  parseStagedManifest,
+  PHONON_MANIFEST_PATH,
+  PHONON_ROOT
+} from '../lib/assets/model-manifest';
+import { serveSplitFiles } from '../lib/assets/split-files';
 import { timeGpu } from '../lib/tts/webgpu/time-gpu.mjs';
 import { wakeReadbacks, type GpuDevice } from '../lib/tts/webgpu/wake-readbacks.mjs';
 import { assetRoot } from './asset-root';
@@ -47,7 +53,19 @@ const hold = (event: MessageEvent): void => {
   early.push(event);
 };
 ctx.addEventListener('message', hold);
-import(/* @vite-ignore */ `${assetRoot()}models/phonon/runtime/worker.js`).then(
+
+/** Phonon downloads its model itself, by the name of the whole file. */
+async function findSplitFiles(): Promise<void> {
+  const response = await fetch(`${assetRoot()}${PHONON_MANIFEST_PATH}`);
+  if (!response.ok) throw new Error(`Phonon manifest missing (${response.status})`);
+  const { files } = parseStagedManifest(await response.json());
+  serveSplitFiles(files, `${assetRoot()}${PHONON_ROOT}`);
+}
+
+Promise.all([
+  import(/* @vite-ignore */ `${assetRoot()}${PHONON_ROOT}runtime/worker.js`),
+  findSplitFiles()
+]).then(
   () => {
     ctx.removeEventListener('message', hold);
     for (const event of early) ctx.onmessage?.(event);

@@ -11,6 +11,7 @@ function harness() {
   const stores = new Map<string, Map<string, Response>>();
   const requests: string[] = [];
   let failShell = false;
+  let redirectIndex = false;
   let claims = 0;
   /** When set, cache writes finish only after this promise. */
   let slowWrites: Promise<void> | null = null;
@@ -21,6 +22,8 @@ function harness() {
     if (url.endsWith('precache-manifest.json')) {
       return new Response(JSON.stringify(['./assets/app-v1.js']));
     }
+    if (redirectIndex && url.endsWith('/index.html'))
+      return Object.defineProperty(new Response('the page'), 'redirected', { value: true });
     if (failShell && url.includes('/assets/')) throw new Error('missing chunk');
     return new Response(`network:${url}`);
   };
@@ -36,6 +39,7 @@ function harness() {
         const put = async (raw: Request | URL | string, response: Response) => {
           if (slowWrites) await slowWrites;
           if (failWrites) throw new Error('QuotaExceededError');
+          if (response.redirected) throw new Error('a redirected page cannot be opened');
           data.set(key(raw), response.clone());
         };
         const add = async (raw: Request | URL | string) => {
@@ -118,6 +122,9 @@ function harness() {
     rejectWrites: () => {
       failWrites = true;
     },
+    redirectIndex: () => {
+      redirectIndex = true;
+    },
     failInstall: () => {
       failShell = true;
     }
@@ -174,6 +181,14 @@ describe('service-worker asset versions', () => {
     const h = harness();
     await h.worker('v1').dispatch('activate');
     expect(h.claims()).toBe(1);
+  });
+
+  it('saves a page that can be opened offline from hosts that redirect index.html', async () => {
+    const h = harness();
+    h.redirectIndex();
+    await h.worker('v1').dispatch('install');
+    const [shell] = [...h.stores.values()];
+    expect(await shell.get('https://site.test/books/index.html')?.text()).toBe('the page');
   });
 
   it('rejects installation when a required shell chunk is missing', async () => {

@@ -3,6 +3,22 @@ export interface ManifestFile {
   path: string;
   bytes: number;
   sha256: string;
+  /** The files to download instead, in order, where the build cut a large one up. */
+  parts?: ManifestFile[];
+}
+
+/** What is really on the server: the parts of a file that was cut up, or else the file. */
+export function deliveredFiles(files: ManifestFile[]): ManifestFile[] {
+  return files.flatMap((file) => file.parts ?? [file]);
+}
+
+/** The same file with its paths starting at another folder. */
+export function filesBelow(root: string, file: ManifestFile): ManifestFile {
+  return {
+    ...file,
+    path: `${root}${file.path}`,
+    ...(file.parts ? { parts: file.parts.map((part) => filesBelow(root, part)) } : {})
+  };
 }
 
 export function parseManifestFiles(raw: unknown): ManifestFile[] {
@@ -24,6 +40,11 @@ export function parseManifestFiles(raw: unknown): ManifestFile[] {
       throw new Error('Asset manifest file is malformed or duplicated');
     }
     seen.add(file.path);
-    return { path: file.path, bytes: file.bytes!, sha256: file.sha256 };
+    const whole = { path: file.path, bytes: file.bytes!, sha256: file.sha256 };
+    if (file.parts === undefined) return whole;
+    const parts = parseManifestFiles(file.parts);
+    if (parts.reduce((sum, part) => sum + part.bytes, 0) !== whole.bytes)
+      throw new Error(`Parts of ${whole.path} do not add up`);
+    return { ...whole, parts };
   });
 }

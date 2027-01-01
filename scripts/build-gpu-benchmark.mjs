@@ -31,6 +31,11 @@ cpSync('tests/fixtures/lstm-original.wgsl', 'dist/benchmark/lstm-original.wgsl')
 cpSync('tests/fixtures/conv-vector-original.wgsl', 'dist/benchmark/conv-vector-original.wgsl');
 cpSync('tests/fixtures/lstm-validation-inputs.json', 'dist/benchmark/lstm-validation-inputs.json');
 
+// The benchmarks read whole files; the build ships the large ones in parts.
+for (const file of ['onnx/model_compact.onnx', 'onnx/model_quantized.onnx', 'ort']) {
+  cpSync(`public/models/kokoro/${file}`, `dist/models/kokoro/${file}`, { recursive: true });
+}
+
 // Optional experimental model: keep it outside the production model inventory.
 if (process.argv[2]) {
   const root = 'dist/benchmark/models/kokoro';

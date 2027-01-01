@@ -204,7 +204,7 @@ async function main() {
     // the error has no "[webgpu]" marker. Damage only the GPU model response;
     // all WASM weights and inference remain real.
     let failedGpuLoads = 0;
-    await page.route('**/onnx/model_compact.onnx', async (route) => {
+    await page.route('**/onnx/model_compact.onnx*', async (route) => {
       if (route.request().method() === 'HEAD') return route.continue();
       failedGpuLoads += 1;
       return route.fulfill({

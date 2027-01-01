@@ -1,5 +1,6 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 import { stampCacheVersions } from './scripts/cache-versions.mjs';
+import { splitLargeFiles } from './scripts/split-large-files.mjs';
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,12 +51,13 @@ function stampServiceWorker(): Plugin {
 
 /**
  * Vite copies all of public/. Ship only model files a manifest lists, so
- * leftovers from earlier staging never reach a deployment.
+ * leftovers from earlier staging never reach a deployment, and cut the large
+ * ones into parts that every host accepts.
  */
-function pruneUnlistedModelFiles(engine: 'kokoro' | 'supertonic' | 'phonon'): Plugin {
+function packModelFiles(engine: 'kokoro' | 'supertonic' | 'phonon'): Plugin {
   const modelDir = fileURLToPath(new URL(`./dist/models/${engine}`, import.meta.url));
   return {
-    name: `pandrator:prune-unlisted-${engine}-files`,
+    name: `pandrator:pack-${engine}-files`,
     apply: 'build',
     closeBundle() {
       const manifestPath = join(modelDir, 'MANIFEST.json');
@@ -69,6 +71,7 @@ function pruneUnlistedModelFiles(engine: 'kokoro' | 'supertonic' | 'phonon'): Pl
         const name = path.slice(modelDir.length + 1).replaceAll('\\', '/');
         if (entry.isFile() && !listed.has(name)) rmSync(path);
       }
+      splitLargeFiles(modelDir);
     }
   };
 }
@@ -103,9 +106,9 @@ export default defineConfig({
   base,
   plugins: [
     svelte(),
-    pruneUnlistedModelFiles('kokoro'),
-    pruneUnlistedModelFiles('supertonic'),
-    pruneUnlistedModelFiles('phonon'),
+    packModelFiles('kokoro'),
+    packModelFiles('supertonic'),
+    packModelFiles('phonon'),
     precacheManifest(),
     stampServiceWorker()
   ],

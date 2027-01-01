@@ -74,8 +74,14 @@ self.addEventListener('install', (event) => {
       const cache = await caches.open(SHELL_CACHE);
       // Precache the shell only — never models (M09.6). 'reload' bypasses a
       // stale HTTP cache so a fresh install always pins the current shell.
-      await cache.add(
-        new Request(new URL('index.html', self.registration.scope), { cache: 'reload' })
+      const indexUrl = new URL('index.html', self.registration.scope);
+      const index = await fetch(new Request(indexUrl, { cache: 'reload' }));
+      if (!index.ok) throw new Error('Page unavailable');
+      // Some hosts (Cloudflare Pages) redirect index.html to its folder. Browsers
+      // refuse to open a page from a redirected response, so save a plain copy.
+      await cache.put(
+        indexUrl,
+        index.redirected ? new Response(index.body, { headers: index.headers }) : index
       );
       // Hashed shell assets (entry, CSS, workers, lazily imported chunks like
       // the MP3 encoder) so every code path resolves offline — dynamic

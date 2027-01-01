@@ -4,7 +4,7 @@
  * wasm/js, voices, tokenizer, configuration — with exact byte counts for
  * download estimates and cache accounting.
  */
-import { parseManifestFiles, type ManifestFile } from './manifest-files';
+import { filesBelow, parseManifestFiles, type ManifestFile } from './manifest-files';
 import type { TtsDevicePreference } from '../tts/protocol';
 import { engineForVoice, phononVoice, supertonicStyle } from '../tts/voices';
 
@@ -155,7 +155,7 @@ export function requiredModelFiles(
   voice: string
 ): StagedManifestFile[] {
   const at = (root: string, manifest: StagedManifest, paths: string[]): StagedManifestFile[] =>
-    paths.map((path) => ({ ...findFile(manifest, path), path: `${root}${path}` }));
+    paths.map((path) => filesBelow(root, findFile(manifest, path)));
   const engine = engineForVoice(voice);
   if (engine === 'kokoro') {
     return at(MODEL_ROOT, manifests.kokoro, requiredAssetPaths(manifests.kokoro, device, voice));

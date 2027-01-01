@@ -11,6 +11,7 @@
  * validated WASM/Q8 path is loaded (M03.6).
  */
 import type { ProgressCallback } from '@huggingface/transformers';
+import { deliveredFiles } from '../lib/assets/manifest-files';
 import {
   hasGpuWeights,
   loadManifestsFor,
@@ -22,6 +23,7 @@ import {
   type StagedManifest,
   type StagedManifestFile
 } from '../lib/assets/model-manifest';
+import { serveSplitFiles } from '../lib/assets/split-files';
 import {
   chooseInitialBackend,
   probeWebGpuAdapter,
@@ -381,13 +383,14 @@ async function handleSynthesize(
       throw error;
     }
     const files = requiredModelFiles(manifests, device, request.voice);
+    serveSplitFiles(files, assetRoot());
     const requiredBytes = files.reduce((total, file) => total + file.bytes, 0);
     progress(request, {
       stage: 'verifying-assets',
       note: device,
       requiredBytes
     });
-    const verifyNotes = await verifyStagedAssets(files, (loaded, total) =>
+    const verifyNotes = await verifyStagedAssets(deliveredFiles(files), (loaded, total) =>
       progress(request, {
         stage: 'verifying-assets',
         loaded,

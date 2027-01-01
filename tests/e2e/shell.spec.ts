@@ -13,7 +13,7 @@ const FORBIDDEN = [
   /localhost:8\d{3}/,
   /pyodide/i,
   /huggingface\.co/i,
-  /\.onnx(\?|$)/i,
+  /\.onnx(\.part\d+)?(\?|$)/i,
   /cdn\.jsdelivr\.net/i
 ];
 

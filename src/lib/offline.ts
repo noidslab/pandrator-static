@@ -8,7 +8,7 @@
  * that completed while `navigator.onLine` was false) — per M09.8 a model-cache
  * hit alone is not enough.
  */
-import { parseManifestFiles } from './assets/manifest-files';
+import { deliveredFiles, parseManifestFiles } from './assets/manifest-files';
 import { kvGet, kvSet } from './storage/db';
 import * as manifest from './assets/model-manifest';
 import type { EngineManifests } from './assets/model-manifest';
@@ -181,7 +181,9 @@ async function modelFilesFor(device: TtsBackend, voice: string): Promise<string[
   );
   const other = manifests.supertonic ?? manifests.phonon;
   const voices = other ? [voice] : [voice, manifest.DEFAULT_VOICE];
-  const files = voices.flatMap((entry) => manifest.requiredModelFiles(manifests, device, entry));
+  const files = deliveredFiles(
+    voices.flatMap((entry) => manifest.requiredModelFiles(manifests, device, entry))
+  );
   for (const file of files) assetSizes.set(file.path, file.bytes);
   return [
     ...new Set([

@@ -1,0 +1,5 @@
+# For Cloudflare, Netlify and others that read this file: lets the CPU voices use several cores.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
